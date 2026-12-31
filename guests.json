@@ -1,0 +1,8 @@
+{
+  "_id": "G-1042",
+  "fullName": "Amina Saparova",
+  "email": "amina.saparova@example.com",
+  "joinedAt": {
+    "$date": "2026-04-08T09:20:00Z"
+  }
+}

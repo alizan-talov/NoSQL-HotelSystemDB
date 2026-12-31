@@ -1,0 +1,20 @@
+{
+  "_id": "B-260814-0182",
+  "guestId": "G-1042",
+  "roomId": "R-0721",
+  "stay": {
+    "hotelName": "Saryarka Garden Hotel",
+    "roomNo": "305",
+    "nightlyKzt": 32000
+  },
+  "checkIn": "2026-08-14",
+  "checkOut": "2026-08-16",
+  "nights": [
+    "2026-08-14",
+    "2026-08-15"
+  ],
+  "status": "completed",
+  "createdAt": {
+    "$date": "2026-07-28T10:35:00Z"
+  }
+}

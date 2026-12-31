@@ -1,0 +1,10 @@
+{
+  "_id": "V-260816-042",
+  "bookingId": "B-260814-0182",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The courtyard was quiet. The desk lamp in room 305 was dim.",
+  "createdAt": {
+    "$date": "2026-08-16T11:40:00Z"
+  }
+}

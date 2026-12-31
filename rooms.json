@@ -1,0 +1,9 @@
+{
+  "_id": "R-0721",
+  "hotelId": "H-041",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+}

@@ -1,0 +1,18 @@
+{
+  "_id": "H-041",
+  "name": "Saryarka Garden Hotel",
+  "city": "Astana",
+  "address": "18 Garden Street",
+  "policy": {
+    "checkIn": "14:00",
+    "checkOut": "12:00",
+    "freeCancelHours": 24
+  },
+  "rating": {
+    "sum": 4,
+    "count": 1,
+    "avg": {
+      "$numberDouble": "4.0"
+    }
+  }
+}
