@@ -1,0 +1,434 @@
+[
+ {
+  "_id": "H-041",
+  "name": "Saryarka Garden Hotel",
+  "city": "Astana",
+  "address": "18 Garden Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "freeCancelHours": 24
+  },
+  "rating": {
+   "sum": 719,
+   "count": 170,
+   "avg": {
+    "$numberDouble": "4.229411764705882"
+   }
+  }
+ },
+ {
+  "_id": "H-001",
+  "name": "Juniper Hotel",
+  "city": "Almaty",
+  "address": "11 Juniper Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 12
+  },
+  "rating": {
+   "sum": 435,
+   "count": 105,
+   "avg": {
+    "$numberDouble": "4.142857142857143"
+   }
+  }
+ },
+ {
+  "_id": "H-002",
+  "name": "Lotus Inn",
+  "city": "Shymkent",
+  "address": "12 Lotus Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 72
+  },
+  "rating": {
+   "sum": 277,
+   "count": 77,
+   "avg": {
+    "$numberDouble": "3.5974025974025974"
+   }
+  }
+ },
+ {
+  "_id": "H-003",
+  "name": "Cedar Lodge",
+  "city": "Astana",
+  "address": "13 Cedar Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 0
+  },
+  "rating": {
+   "sum": 276,
+   "count": 65,
+   "avg": {
+    "$numberDouble": "4.246153846153846"
+   }
+  }
+ },
+ {
+  "_id": "H-004",
+  "name": "Birch Place",
+  "city": "Almaty",
+  "address": "14 Birch Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "freeCancelHours": 0
+  },
+  "rating": {
+   "sum": 162,
+   "count": 43,
+   "avg": {
+    "$numberDouble": "3.7674418604651163"
+   }
+  }
+ },
+ {
+  "_id": "H-005",
+  "name": "Orchard Hotel",
+  "city": "Shymkent",
+  "address": "15 Orchard Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 24
+  },
+  "rating": {
+   "sum": 162,
+   "count": 38,
+   "avg": {
+    "$numberDouble": "4.2631578947368425"
+   }
+  }
+ },
+ {
+  "_id": "H-006",
+  "name": "Amber Inn",
+  "city": "Astana",
+  "address": "16 Amber Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 12
+  },
+  "rating": {
+   "sum": 128,
+   "count": 33,
+   "avg": {
+    "$numberDouble": "3.878787878787879"
+   }
+  }
+ },
+ {
+  "_id": "H-007",
+  "name": "Tulip Lodge",
+  "city": "Almaty",
+  "address": "17 Tulip Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 48
+  },
+  "rating": {
+   "sum": 91,
+   "count": 21,
+   "avg": {
+    "$numberDouble": "4.333333333333333"
+   }
+  }
+ },
+ {
+  "_id": "H-008",
+  "name": "Steppe Place",
+  "city": "Shymkent",
+  "address": "18 Steppe Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 24
+  },
+  "rating": {
+   "sum": 113,
+   "count": 30,
+   "avg": {
+    "$numberDouble": "3.7666666666666666"
+   }
+  }
+ },
+ {
+  "_id": "H-009",
+  "name": "Maple Hotel",
+  "city": "Astana",
+  "address": "19 Maple Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 12
+  },
+  "rating": {
+   "sum": 87,
+   "count": 22,
+   "avg": {
+    "$numberDouble": "3.9545454545454546"
+   }
+  }
+ },
+ {
+  "_id": "H-010",
+  "name": "Dune Inn",
+  "city": "Almaty",
+  "address": "20 Dune Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "12:00",
+   "freeCancelHours": 24
+  },
+  "rating": {
+   "sum": 84,
+   "count": 22,
+   "avg": {
+    "$numberDouble": "3.8181818181818183"
+   }
+  }
+ },
+ {
+  "_id": "H-011",
+  "name": "Apricot Lodge",
+  "city": "Shymkent",
+  "address": "21 Apricot Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 48
+  },
+  "rating": {
+   "sum": 88,
+   "count": 20,
+   "avg": {
+    "$numberDouble": "4.4"
+   }
+  }
+ },
+ {
+  "_id": "H-012",
+  "name": "Quartz Place",
+  "city": "Astana",
+  "address": "22 Quartz Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "12:00",
+   "freeCancelHours": 0
+  },
+  "rating": {
+   "sum": 70,
+   "count": 18,
+   "avg": {
+    "$numberDouble": "3.888888888888889"
+   }
+  }
+ },
+ {
+  "_id": "H-013",
+  "name": "Willow Hotel",
+  "city": "Almaty",
+  "address": "23 Willow Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "12:00",
+   "freeCancelHours": 48
+  },
+  "rating": {
+   "sum": 65,
+   "count": 15,
+   "avg": {
+    "$numberDouble": "4.333333333333333"
+   }
+  }
+ },
+ {
+  "_id": "H-014",
+  "name": "Rowan Inn",
+  "city": "Shymkent",
+  "address": "24 Rowan Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "freeCancelHours": 24
+  },
+  "rating": {
+   "sum": 31,
+   "count": 8,
+   "avg": {
+    "$numberDouble": "3.875"
+   }
+  }
+ },
+ {
+  "_id": "H-015",
+  "name": "Silk Lodge",
+  "city": "Astana",
+  "address": "25 Silk Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 24
+  },
+  "rating": {
+   "sum": 93,
+   "count": 22,
+   "avg": {
+    "$numberDouble": "4.2272727272727275"
+   }
+  }
+ },
+ {
+  "_id": "H-016",
+  "name": "Coral Place",
+  "city": "Almaty",
+  "address": "26 Coral Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 12
+  },
+  "rating": {
+   "sum": 51,
+   "count": 14,
+   "avg": {
+    "$numberDouble": "3.642857142857143"
+   }
+  }
+ },
+ {
+  "_id": "H-017",
+  "name": "Linden Hotel",
+  "city": "Shymkent",
+  "address": "27 Linden Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "freeCancelHours": 72
+  },
+  "rating": {
+   "sum": 53,
+   "count": 11,
+   "avg": {
+    "$numberDouble": "4.818181818181818"
+   }
+  }
+ },
+ {
+  "_id": "H-018",
+  "name": "Willowbank Inn",
+  "city": "Astana",
+  "address": "28 Willowbank Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "12:00",
+   "freeCancelHours": 48
+  },
+  "rating": {
+   "sum": 55,
+   "count": 14,
+   "avg": {
+    "$numberDouble": "3.9285714285714284"
+   }
+  }
+ },
+ {
+  "_id": "H-019",
+  "name": "Summit Lodge",
+  "city": "Almaty",
+  "address": "29 Summit Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 48
+  },
+  "rating": {
+   "sum": 59,
+   "count": 14,
+   "avg": {
+    "$numberDouble": "4.214285714285714"
+   }
+  }
+ },
+ {
+  "_id": "H-020",
+  "name": "Pearl Place",
+  "city": "Shymkent",
+  "address": "30 Pearl Street",
+  "policy": {
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "freeCancelHours": 12
+  },
+  "rating": {
+   "sum": 22,
+   "count": 7,
+   "avg": {
+    "$numberDouble": "3.142857142857143"
+   }
+  }
+ },
+ {
+  "_id": "H-021",
+  "name": "Oasis Hotel",
+  "city": "Astana",
+  "address": "31 Oasis Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 48
+  },
+  "rating": {
+   "sum": 43,
+   "count": 9,
+   "avg": {
+    "$numberDouble": "4.777777777777778"
+   }
+  }
+ },
+ {
+  "_id": "H-022",
+  "name": "Moss Inn",
+  "city": "Almaty",
+  "address": "32 Moss Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "12:00",
+   "freeCancelHours": 72
+  },
+  "rating": {
+   "sum": 57,
+   "count": 15,
+   "avg": {
+    "$numberDouble": "3.8"
+   }
+  }
+ },
+ {
+  "_id": "H-023",
+  "name": "Jasmine Lodge",
+  "city": "Shymkent",
+  "address": "33 Jasmine Street",
+  "policy": {
+   "checkIn": "15:00",
+   "checkOut": "11:00",
+   "freeCancelHours": 48
+  },
+  "rating": {
+   "sum": 27,
+   "count": 7,
+   "avg": {
+    "$numberDouble": "3.857142857142857"
+   }
+  }
+ }
+]

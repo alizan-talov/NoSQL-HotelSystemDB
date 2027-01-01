@@ -1,0 +1,4322 @@
+[
+ {
+  "_id": "R-0721",
+  "hotelId": "H-041",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0002",
+  "hotelId": "H-041",
+  "number": "202",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0003",
+  "hotelId": "H-041",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 18000,
+  "active": true
+ },
+ {
+  "_id": "R-0004",
+  "hotelId": "H-041",
+  "number": "204",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0005",
+  "hotelId": "H-041",
+  "number": "205",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 41000,
+  "active": true
+ },
+ {
+  "_id": "R-0006",
+  "hotelId": "H-041",
+  "number": "206",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0007",
+  "hotelId": "H-041",
+  "number": "207",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 18000,
+  "active": true
+ },
+ {
+  "_id": "R-0008",
+  "hotelId": "H-041",
+  "number": "208",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 14000,
+  "active": true
+ },
+ {
+  "_id": "R-0009",
+  "hotelId": "H-041",
+  "number": "209",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 18000,
+  "active": true
+ },
+ {
+  "_id": "R-0010",
+  "hotelId": "H-041",
+  "number": "210",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0011",
+  "hotelId": "H-041",
+  "number": "211",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0012",
+  "hotelId": "H-041",
+  "number": "212",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0013",
+  "hotelId": "H-041",
+  "number": "213",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 18000,
+  "active": true
+ },
+ {
+  "_id": "R-0014",
+  "hotelId": "H-041",
+  "number": "214",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0015",
+  "hotelId": "H-041",
+  "number": "215",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0016",
+  "hotelId": "H-041",
+  "number": "216",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 14000,
+  "active": true
+ },
+ {
+  "_id": "R-0017",
+  "hotelId": "H-041",
+  "number": "217",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0018",
+  "hotelId": "H-041",
+  "number": "218",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0019",
+  "hotelId": "H-041",
+  "number": "219",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0020",
+  "hotelId": "H-041",
+  "number": "220",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 20000,
+  "active": true
+ },
+ {
+  "_id": "R-0021",
+  "hotelId": "H-001",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0022",
+  "hotelId": "H-001",
+  "number": "102",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 18000,
+  "active": true
+ },
+ {
+  "_id": "R-0023",
+  "hotelId": "H-001",
+  "number": "103",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0024",
+  "hotelId": "H-001",
+  "number": "104",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0025",
+  "hotelId": "H-001",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0026",
+  "hotelId": "H-001",
+  "number": "201",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0027",
+  "hotelId": "H-001",
+  "number": "202",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0028",
+  "hotelId": "H-001",
+  "number": "203",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0029",
+  "hotelId": "H-001",
+  "number": "204",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 16000,
+  "active": true
+ },
+ {
+  "_id": "R-0030",
+  "hotelId": "H-001",
+  "number": "205",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0031",
+  "hotelId": "H-001",
+  "number": "301",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0032",
+  "hotelId": "H-001",
+  "number": "302",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0033",
+  "hotelId": "H-001",
+  "number": "303",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0034",
+  "hotelId": "H-001",
+  "number": "304",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0035",
+  "hotelId": "H-001",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0036",
+  "hotelId": "H-001",
+  "number": "401",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0037",
+  "hotelId": "H-001",
+  "number": "402",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0038",
+  "hotelId": "H-001",
+  "number": "403",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0039",
+  "hotelId": "H-001",
+  "number": "404",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 44000,
+  "active": true
+ },
+ {
+  "_id": "R-0040",
+  "hotelId": "H-001",
+  "number": "405",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0041",
+  "hotelId": "H-002",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0042",
+  "hotelId": "H-002",
+  "number": "102",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 41000,
+  "active": true
+ },
+ {
+  "_id": "R-0043",
+  "hotelId": "H-002",
+  "number": "103",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 47000,
+  "active": true
+ },
+ {
+  "_id": "R-0044",
+  "hotelId": "H-002",
+  "number": "104",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0045",
+  "hotelId": "H-002",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0046",
+  "hotelId": "H-002",
+  "number": "201",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0047",
+  "hotelId": "H-002",
+  "number": "202",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0048",
+  "hotelId": "H-002",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0049",
+  "hotelId": "H-002",
+  "number": "204",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0050",
+  "hotelId": "H-002",
+  "number": "205",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0051",
+  "hotelId": "H-002",
+  "number": "301",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0052",
+  "hotelId": "H-002",
+  "number": "302",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 44000,
+  "active": true
+ },
+ {
+  "_id": "R-0053",
+  "hotelId": "H-002",
+  "number": "303",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0054",
+  "hotelId": "H-002",
+  "number": "304",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0055",
+  "hotelId": "H-002",
+  "number": "305",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0056",
+  "hotelId": "H-002",
+  "number": "401",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0057",
+  "hotelId": "H-002",
+  "number": "402",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0058",
+  "hotelId": "H-002",
+  "number": "403",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0059",
+  "hotelId": "H-002",
+  "number": "404",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 44000,
+  "active": true
+ },
+ {
+  "_id": "R-0060",
+  "hotelId": "H-002",
+  "number": "405",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0061",
+  "hotelId": "H-003",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0062",
+  "hotelId": "H-003",
+  "number": "102",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0063",
+  "hotelId": "H-003",
+  "number": "103",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0064",
+  "hotelId": "H-003",
+  "number": "104",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0065",
+  "hotelId": "H-003",
+  "number": "105",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0066",
+  "hotelId": "H-003",
+  "number": "201",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0067",
+  "hotelId": "H-003",
+  "number": "202",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0068",
+  "hotelId": "H-003",
+  "number": "203",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0069",
+  "hotelId": "H-003",
+  "number": "204",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 41000,
+  "active": true
+ },
+ {
+  "_id": "R-0070",
+  "hotelId": "H-003",
+  "number": "205",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 47000,
+  "active": true
+ },
+ {
+  "_id": "R-0071",
+  "hotelId": "H-003",
+  "number": "301",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0072",
+  "hotelId": "H-003",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 40000,
+  "active": true
+ },
+ {
+  "_id": "R-0073",
+  "hotelId": "H-003",
+  "number": "303",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 43000,
+  "active": true
+ },
+ {
+  "_id": "R-0074",
+  "hotelId": "H-003",
+  "number": "304",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0075",
+  "hotelId": "H-003",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": false
+ },
+ {
+  "_id": "R-0076",
+  "hotelId": "H-003",
+  "number": "401",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0077",
+  "hotelId": "H-003",
+  "number": "402",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0078",
+  "hotelId": "H-003",
+  "number": "403",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0079",
+  "hotelId": "H-003",
+  "number": "404",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0080",
+  "hotelId": "H-003",
+  "number": "405",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 42000,
+  "active": true
+ },
+ {
+  "_id": "R-0081",
+  "hotelId": "H-004",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 20000,
+  "active": true
+ },
+ {
+  "_id": "R-0082",
+  "hotelId": "H-004",
+  "number": "102",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0083",
+  "hotelId": "H-004",
+  "number": "103",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 22000,
+  "active": false
+ },
+ {
+  "_id": "R-0084",
+  "hotelId": "H-004",
+  "number": "104",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 40000,
+  "active": true
+ },
+ {
+  "_id": "R-0085",
+  "hotelId": "H-004",
+  "number": "105",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0086",
+  "hotelId": "H-004",
+  "number": "201",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0087",
+  "hotelId": "H-004",
+  "number": "202",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0088",
+  "hotelId": "H-004",
+  "number": "203",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 17000,
+  "active": true
+ },
+ {
+  "_id": "R-0089",
+  "hotelId": "H-004",
+  "number": "204",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0090",
+  "hotelId": "H-004",
+  "number": "205",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0091",
+  "hotelId": "H-004",
+  "number": "301",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0092",
+  "hotelId": "H-004",
+  "number": "302",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0093",
+  "hotelId": "H-004",
+  "number": "303",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0094",
+  "hotelId": "H-004",
+  "number": "304",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0095",
+  "hotelId": "H-004",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0096",
+  "hotelId": "H-004",
+  "number": "401",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0097",
+  "hotelId": "H-004",
+  "number": "402",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 20000,
+  "active": true
+ },
+ {
+  "_id": "R-0098",
+  "hotelId": "H-004",
+  "number": "403",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0099",
+  "hotelId": "H-004",
+  "number": "404",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0100",
+  "hotelId": "H-004",
+  "number": "405",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0101",
+  "hotelId": "H-005",
+  "number": "101",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0102",
+  "hotelId": "H-005",
+  "number": "102",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0103",
+  "hotelId": "H-005",
+  "number": "103",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0104",
+  "hotelId": "H-005",
+  "number": "104",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0105",
+  "hotelId": "H-005",
+  "number": "105",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0106",
+  "hotelId": "H-005",
+  "number": "201",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0107",
+  "hotelId": "H-005",
+  "number": "202",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0108",
+  "hotelId": "H-005",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0109",
+  "hotelId": "H-005",
+  "number": "204",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0110",
+  "hotelId": "H-005",
+  "number": "205",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0111",
+  "hotelId": "H-005",
+  "number": "301",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0112",
+  "hotelId": "H-005",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0113",
+  "hotelId": "H-005",
+  "number": "303",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 28000,
+  "active": false
+ },
+ {
+  "_id": "R-0114",
+  "hotelId": "H-005",
+  "number": "304",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0115",
+  "hotelId": "H-005",
+  "number": "305",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0116",
+  "hotelId": "H-005",
+  "number": "401",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0117",
+  "hotelId": "H-005",
+  "number": "402",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0118",
+  "hotelId": "H-005",
+  "number": "403",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0119",
+  "hotelId": "H-005",
+  "number": "404",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 38000,
+  "active": true
+ },
+ {
+  "_id": "R-0120",
+  "hotelId": "H-005",
+  "number": "405",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0121",
+  "hotelId": "H-006",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0122",
+  "hotelId": "H-006",
+  "number": "102",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0123",
+  "hotelId": "H-006",
+  "number": "103",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0124",
+  "hotelId": "H-006",
+  "number": "104",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0125",
+  "hotelId": "H-006",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0126",
+  "hotelId": "H-006",
+  "number": "201",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 40000,
+  "active": false
+ },
+ {
+  "_id": "R-0127",
+  "hotelId": "H-006",
+  "number": "202",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0128",
+  "hotelId": "H-006",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0129",
+  "hotelId": "H-006",
+  "number": "204",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0130",
+  "hotelId": "H-006",
+  "number": "205",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0131",
+  "hotelId": "H-006",
+  "number": "301",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0132",
+  "hotelId": "H-006",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0133",
+  "hotelId": "H-006",
+  "number": "303",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0134",
+  "hotelId": "H-006",
+  "number": "304",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0135",
+  "hotelId": "H-006",
+  "number": "305",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0136",
+  "hotelId": "H-006",
+  "number": "401",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0137",
+  "hotelId": "H-006",
+  "number": "402",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0138",
+  "hotelId": "H-006",
+  "number": "403",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 42000,
+  "active": true
+ },
+ {
+  "_id": "R-0139",
+  "hotelId": "H-006",
+  "number": "404",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0140",
+  "hotelId": "H-006",
+  "number": "405",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0141",
+  "hotelId": "H-007",
+  "number": "101",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0142",
+  "hotelId": "H-007",
+  "number": "102",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 38000,
+  "active": true
+ },
+ {
+  "_id": "R-0143",
+  "hotelId": "H-007",
+  "number": "103",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0144",
+  "hotelId": "H-007",
+  "number": "104",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0145",
+  "hotelId": "H-007",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0146",
+  "hotelId": "H-007",
+  "number": "201",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0147",
+  "hotelId": "H-007",
+  "number": "202",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0148",
+  "hotelId": "H-007",
+  "number": "203",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0149",
+  "hotelId": "H-007",
+  "number": "204",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0150",
+  "hotelId": "H-007",
+  "number": "205",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 42000,
+  "active": true
+ },
+ {
+  "_id": "R-0151",
+  "hotelId": "H-007",
+  "number": "301",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0152",
+  "hotelId": "H-007",
+  "number": "302",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 40000,
+  "active": true
+ },
+ {
+  "_id": "R-0153",
+  "hotelId": "H-007",
+  "number": "303",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 48000,
+  "active": true
+ },
+ {
+  "_id": "R-0154",
+  "hotelId": "H-007",
+  "number": "304",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0155",
+  "hotelId": "H-007",
+  "number": "305",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0156",
+  "hotelId": "H-007",
+  "number": "401",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 42000,
+  "active": false
+ },
+ {
+  "_id": "R-0157",
+  "hotelId": "H-007",
+  "number": "402",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0158",
+  "hotelId": "H-007",
+  "number": "403",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 44000,
+  "active": true
+ },
+ {
+  "_id": "R-0159",
+  "hotelId": "H-007",
+  "number": "404",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0160",
+  "hotelId": "H-007",
+  "number": "405",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0161",
+  "hotelId": "H-008",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0162",
+  "hotelId": "H-008",
+  "number": "102",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0163",
+  "hotelId": "H-008",
+  "number": "103",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 39000,
+  "active": true
+ },
+ {
+  "_id": "R-0164",
+  "hotelId": "H-008",
+  "number": "104",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0165",
+  "hotelId": "H-008",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0166",
+  "hotelId": "H-008",
+  "number": "201",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0167",
+  "hotelId": "H-008",
+  "number": "202",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 13000,
+  "active": true
+ },
+ {
+  "_id": "R-0168",
+  "hotelId": "H-008",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0169",
+  "hotelId": "H-008",
+  "number": "204",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 20000,
+  "active": false
+ },
+ {
+  "_id": "R-0170",
+  "hotelId": "H-008",
+  "number": "205",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0171",
+  "hotelId": "H-008",
+  "number": "301",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0172",
+  "hotelId": "H-008",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0173",
+  "hotelId": "H-008",
+  "number": "303",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0174",
+  "hotelId": "H-008",
+  "number": "304",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0175",
+  "hotelId": "H-008",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0176",
+  "hotelId": "H-008",
+  "number": "401",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0177",
+  "hotelId": "H-008",
+  "number": "402",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0178",
+  "hotelId": "H-008",
+  "number": "403",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0179",
+  "hotelId": "H-008",
+  "number": "404",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0180",
+  "hotelId": "H-008",
+  "number": "405",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0181",
+  "hotelId": "H-009",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0182",
+  "hotelId": "H-009",
+  "number": "102",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0183",
+  "hotelId": "H-009",
+  "number": "103",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0184",
+  "hotelId": "H-009",
+  "number": "104",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0185",
+  "hotelId": "H-009",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0186",
+  "hotelId": "H-009",
+  "number": "201",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0187",
+  "hotelId": "H-009",
+  "number": "202",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0188",
+  "hotelId": "H-009",
+  "number": "203",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 18000,
+  "active": true
+ },
+ {
+  "_id": "R-0189",
+  "hotelId": "H-009",
+  "number": "204",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0190",
+  "hotelId": "H-009",
+  "number": "205",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0191",
+  "hotelId": "H-009",
+  "number": "301",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0192",
+  "hotelId": "H-009",
+  "number": "302",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0193",
+  "hotelId": "H-009",
+  "number": "303",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0194",
+  "hotelId": "H-009",
+  "number": "304",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 41000,
+  "active": true
+ },
+ {
+  "_id": "R-0195",
+  "hotelId": "H-009",
+  "number": "305",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 43000,
+  "active": true
+ },
+ {
+  "_id": "R-0196",
+  "hotelId": "H-009",
+  "number": "401",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0197",
+  "hotelId": "H-009",
+  "number": "402",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0198",
+  "hotelId": "H-009",
+  "number": "403",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0199",
+  "hotelId": "H-009",
+  "number": "404",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0200",
+  "hotelId": "H-009",
+  "number": "405",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0201",
+  "hotelId": "H-010",
+  "number": "101",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0202",
+  "hotelId": "H-010",
+  "number": "102",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0203",
+  "hotelId": "H-010",
+  "number": "103",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0204",
+  "hotelId": "H-010",
+  "number": "104",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0205",
+  "hotelId": "H-010",
+  "number": "105",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0206",
+  "hotelId": "H-010",
+  "number": "201",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 37000,
+  "active": false
+ },
+ {
+  "_id": "R-0207",
+  "hotelId": "H-010",
+  "number": "202",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0208",
+  "hotelId": "H-010",
+  "number": "203",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0209",
+  "hotelId": "H-010",
+  "number": "204",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0210",
+  "hotelId": "H-010",
+  "number": "205",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0211",
+  "hotelId": "H-010",
+  "number": "301",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0212",
+  "hotelId": "H-010",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0213",
+  "hotelId": "H-010",
+  "number": "303",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0214",
+  "hotelId": "H-010",
+  "number": "304",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0215",
+  "hotelId": "H-010",
+  "number": "305",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 41000,
+  "active": true
+ },
+ {
+  "_id": "R-0216",
+  "hotelId": "H-010",
+  "number": "401",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0217",
+  "hotelId": "H-010",
+  "number": "402",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0218",
+  "hotelId": "H-010",
+  "number": "403",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0219",
+  "hotelId": "H-010",
+  "number": "404",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0220",
+  "hotelId": "H-010",
+  "number": "405",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 47000,
+  "active": true
+ },
+ {
+  "_id": "R-0221",
+  "hotelId": "H-011",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0222",
+  "hotelId": "H-011",
+  "number": "102",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 34000,
+  "active": false
+ },
+ {
+  "_id": "R-0223",
+  "hotelId": "H-011",
+  "number": "103",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 38000,
+  "active": true
+ },
+ {
+  "_id": "R-0224",
+  "hotelId": "H-011",
+  "number": "104",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0225",
+  "hotelId": "H-011",
+  "number": "105",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 38000,
+  "active": true
+ },
+ {
+  "_id": "R-0226",
+  "hotelId": "H-011",
+  "number": "201",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 39000,
+  "active": true
+ },
+ {
+  "_id": "R-0227",
+  "hotelId": "H-011",
+  "number": "202",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0228",
+  "hotelId": "H-011",
+  "number": "203",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0229",
+  "hotelId": "H-011",
+  "number": "204",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0230",
+  "hotelId": "H-011",
+  "number": "205",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0231",
+  "hotelId": "H-011",
+  "number": "301",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0232",
+  "hotelId": "H-011",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 38000,
+  "active": true
+ },
+ {
+  "_id": "R-0233",
+  "hotelId": "H-011",
+  "number": "303",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0234",
+  "hotelId": "H-011",
+  "number": "304",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0235",
+  "hotelId": "H-011",
+  "number": "305",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 46000,
+  "active": true
+ },
+ {
+  "_id": "R-0236",
+  "hotelId": "H-011",
+  "number": "401",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0237",
+  "hotelId": "H-011",
+  "number": "402",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 40000,
+  "active": true
+ },
+ {
+  "_id": "R-0238",
+  "hotelId": "H-011",
+  "number": "403",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0239",
+  "hotelId": "H-011",
+  "number": "404",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0240",
+  "hotelId": "H-011",
+  "number": "405",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0241",
+  "hotelId": "H-012",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 18000,
+  "active": true
+ },
+ {
+  "_id": "R-0242",
+  "hotelId": "H-012",
+  "number": "102",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 15000,
+  "active": true
+ },
+ {
+  "_id": "R-0243",
+  "hotelId": "H-012",
+  "number": "103",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0244",
+  "hotelId": "H-012",
+  "number": "104",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0245",
+  "hotelId": "H-012",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0246",
+  "hotelId": "H-012",
+  "number": "201",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0247",
+  "hotelId": "H-012",
+  "number": "202",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": false
+ },
+ {
+  "_id": "R-0248",
+  "hotelId": "H-012",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0249",
+  "hotelId": "H-012",
+  "number": "204",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 41000,
+  "active": true
+ },
+ {
+  "_id": "R-0250",
+  "hotelId": "H-012",
+  "number": "205",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0251",
+  "hotelId": "H-012",
+  "number": "301",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0252",
+  "hotelId": "H-012",
+  "number": "302",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 38000,
+  "active": true
+ },
+ {
+  "_id": "R-0253",
+  "hotelId": "H-012",
+  "number": "303",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 18000,
+  "active": true
+ },
+ {
+  "_id": "R-0254",
+  "hotelId": "H-012",
+  "number": "304",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0255",
+  "hotelId": "H-012",
+  "number": "305",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0256",
+  "hotelId": "H-012",
+  "number": "401",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0257",
+  "hotelId": "H-012",
+  "number": "402",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0258",
+  "hotelId": "H-012",
+  "number": "403",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0259",
+  "hotelId": "H-012",
+  "number": "404",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0260",
+  "hotelId": "H-012",
+  "number": "405",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 39000,
+  "active": true
+ },
+ {
+  "_id": "R-0261",
+  "hotelId": "H-013",
+  "number": "101",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0262",
+  "hotelId": "H-013",
+  "number": "102",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0263",
+  "hotelId": "H-013",
+  "number": "103",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0264",
+  "hotelId": "H-013",
+  "number": "104",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0265",
+  "hotelId": "H-013",
+  "number": "105",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0266",
+  "hotelId": "H-013",
+  "number": "201",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0267",
+  "hotelId": "H-013",
+  "number": "202",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0268",
+  "hotelId": "H-013",
+  "number": "203",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0269",
+  "hotelId": "H-013",
+  "number": "204",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0270",
+  "hotelId": "H-013",
+  "number": "205",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 43000,
+  "active": true
+ },
+ {
+  "_id": "R-0271",
+  "hotelId": "H-013",
+  "number": "301",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0272",
+  "hotelId": "H-013",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0273",
+  "hotelId": "H-013",
+  "number": "303",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": false
+ },
+ {
+  "_id": "R-0274",
+  "hotelId": "H-013",
+  "number": "304",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0275",
+  "hotelId": "H-013",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": false
+ },
+ {
+  "_id": "R-0276",
+  "hotelId": "H-013",
+  "number": "401",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0277",
+  "hotelId": "H-013",
+  "number": "402",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0278",
+  "hotelId": "H-013",
+  "number": "403",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 16000,
+  "active": true
+ },
+ {
+  "_id": "R-0279",
+  "hotelId": "H-013",
+  "number": "404",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0280",
+  "hotelId": "H-013",
+  "number": "405",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0281",
+  "hotelId": "H-014",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": false
+ },
+ {
+  "_id": "R-0282",
+  "hotelId": "H-014",
+  "number": "102",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0283",
+  "hotelId": "H-014",
+  "number": "103",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0284",
+  "hotelId": "H-014",
+  "number": "104",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 45000,
+  "active": true
+ },
+ {
+  "_id": "R-0285",
+  "hotelId": "H-014",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": false
+ },
+ {
+  "_id": "R-0286",
+  "hotelId": "H-014",
+  "number": "201",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0287",
+  "hotelId": "H-014",
+  "number": "202",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0288",
+  "hotelId": "H-014",
+  "number": "203",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0289",
+  "hotelId": "H-014",
+  "number": "204",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0290",
+  "hotelId": "H-014",
+  "number": "205",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0291",
+  "hotelId": "H-014",
+  "number": "301",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0292",
+  "hotelId": "H-014",
+  "number": "302",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0293",
+  "hotelId": "H-014",
+  "number": "303",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0294",
+  "hotelId": "H-014",
+  "number": "304",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0295",
+  "hotelId": "H-014",
+  "number": "305",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0296",
+  "hotelId": "H-014",
+  "number": "401",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0297",
+  "hotelId": "H-014",
+  "number": "402",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0298",
+  "hotelId": "H-014",
+  "number": "403",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0299",
+  "hotelId": "H-014",
+  "number": "404",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0300",
+  "hotelId": "H-014",
+  "number": "405",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0301",
+  "hotelId": "H-015",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0302",
+  "hotelId": "H-015",
+  "number": "102",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 41000,
+  "active": true
+ },
+ {
+  "_id": "R-0303",
+  "hotelId": "H-015",
+  "number": "103",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0304",
+  "hotelId": "H-015",
+  "number": "104",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0305",
+  "hotelId": "H-015",
+  "number": "105",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 42000,
+  "active": true
+ },
+ {
+  "_id": "R-0306",
+  "hotelId": "H-015",
+  "number": "201",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0307",
+  "hotelId": "H-015",
+  "number": "202",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 30000,
+  "active": false
+ },
+ {
+  "_id": "R-0308",
+  "hotelId": "H-015",
+  "number": "203",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 48000,
+  "active": true
+ },
+ {
+  "_id": "R-0309",
+  "hotelId": "H-015",
+  "number": "204",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 45000,
+  "active": true
+ },
+ {
+  "_id": "R-0310",
+  "hotelId": "H-015",
+  "number": "205",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0311",
+  "hotelId": "H-015",
+  "number": "301",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 48000,
+  "active": true
+ },
+ {
+  "_id": "R-0312",
+  "hotelId": "H-015",
+  "number": "302",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 43000,
+  "active": true
+ },
+ {
+  "_id": "R-0313",
+  "hotelId": "H-015",
+  "number": "303",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0314",
+  "hotelId": "H-015",
+  "number": "304",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 49000,
+  "active": true
+ },
+ {
+  "_id": "R-0315",
+  "hotelId": "H-015",
+  "number": "305",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 38000,
+  "active": true
+ },
+ {
+  "_id": "R-0316",
+  "hotelId": "H-015",
+  "number": "401",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 40000,
+  "active": true
+ },
+ {
+  "_id": "R-0317",
+  "hotelId": "H-015",
+  "number": "402",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 38000,
+  "active": true
+ },
+ {
+  "_id": "R-0318",
+  "hotelId": "H-015",
+  "number": "403",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0319",
+  "hotelId": "H-015",
+  "number": "404",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0320",
+  "hotelId": "H-015",
+  "number": "405",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 39000,
+  "active": true
+ },
+ {
+  "_id": "R-0321",
+  "hotelId": "H-016",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0322",
+  "hotelId": "H-016",
+  "number": "102",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0323",
+  "hotelId": "H-016",
+  "number": "103",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0324",
+  "hotelId": "H-016",
+  "number": "104",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 20000,
+  "active": true
+ },
+ {
+  "_id": "R-0325",
+  "hotelId": "H-016",
+  "number": "105",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0326",
+  "hotelId": "H-016",
+  "number": "201",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0327",
+  "hotelId": "H-016",
+  "number": "202",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0328",
+  "hotelId": "H-016",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0329",
+  "hotelId": "H-016",
+  "number": "204",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0330",
+  "hotelId": "H-016",
+  "number": "205",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0331",
+  "hotelId": "H-016",
+  "number": "301",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0332",
+  "hotelId": "H-016",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0333",
+  "hotelId": "H-016",
+  "number": "303",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0334",
+  "hotelId": "H-016",
+  "number": "304",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0335",
+  "hotelId": "H-016",
+  "number": "305",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 17000,
+  "active": true
+ },
+ {
+  "_id": "R-0336",
+  "hotelId": "H-016",
+  "number": "401",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0337",
+  "hotelId": "H-016",
+  "number": "402",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 20000,
+  "active": true
+ },
+ {
+  "_id": "R-0338",
+  "hotelId": "H-016",
+  "number": "403",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0339",
+  "hotelId": "H-016",
+  "number": "404",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0340",
+  "hotelId": "H-016",
+  "number": "405",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0341",
+  "hotelId": "H-017",
+  "number": "101",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0342",
+  "hotelId": "H-017",
+  "number": "102",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0343",
+  "hotelId": "H-017",
+  "number": "103",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 23000,
+  "active": false
+ },
+ {
+  "_id": "R-0344",
+  "hotelId": "H-017",
+  "number": "104",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 42000,
+  "active": true
+ },
+ {
+  "_id": "R-0345",
+  "hotelId": "H-017",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0346",
+  "hotelId": "H-017",
+  "number": "201",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0347",
+  "hotelId": "H-017",
+  "number": "202",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 23000,
+  "active": false
+ },
+ {
+  "_id": "R-0348",
+  "hotelId": "H-017",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0349",
+  "hotelId": "H-017",
+  "number": "204",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0350",
+  "hotelId": "H-017",
+  "number": "205",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 42000,
+  "active": true
+ },
+ {
+  "_id": "R-0351",
+  "hotelId": "H-017",
+  "number": "301",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0352",
+  "hotelId": "H-017",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0353",
+  "hotelId": "H-017",
+  "number": "303",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0354",
+  "hotelId": "H-017",
+  "number": "304",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0355",
+  "hotelId": "H-017",
+  "number": "305",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 17000,
+  "active": true
+ },
+ {
+  "_id": "R-0356",
+  "hotelId": "H-017",
+  "number": "401",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0357",
+  "hotelId": "H-017",
+  "number": "402",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0358",
+  "hotelId": "H-017",
+  "number": "403",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0359",
+  "hotelId": "H-017",
+  "number": "404",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0360",
+  "hotelId": "H-017",
+  "number": "405",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0361",
+  "hotelId": "H-018",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0362",
+  "hotelId": "H-018",
+  "number": "102",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0363",
+  "hotelId": "H-018",
+  "number": "103",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0364",
+  "hotelId": "H-018",
+  "number": "104",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0365",
+  "hotelId": "H-018",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0366",
+  "hotelId": "H-018",
+  "number": "201",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0367",
+  "hotelId": "H-018",
+  "number": "202",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0368",
+  "hotelId": "H-018",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0369",
+  "hotelId": "H-018",
+  "number": "204",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 41000,
+  "active": true
+ },
+ {
+  "_id": "R-0370",
+  "hotelId": "H-018",
+  "number": "205",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0371",
+  "hotelId": "H-018",
+  "number": "301",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0372",
+  "hotelId": "H-018",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0373",
+  "hotelId": "H-018",
+  "number": "303",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0374",
+  "hotelId": "H-018",
+  "number": "304",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0375",
+  "hotelId": "H-018",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0376",
+  "hotelId": "H-018",
+  "number": "401",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0377",
+  "hotelId": "H-018",
+  "number": "402",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": false
+ },
+ {
+  "_id": "R-0378",
+  "hotelId": "H-018",
+  "number": "403",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0379",
+  "hotelId": "H-018",
+  "number": "404",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0380",
+  "hotelId": "H-018",
+  "number": "405",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0381",
+  "hotelId": "H-019",
+  "number": "101",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0382",
+  "hotelId": "H-019",
+  "number": "102",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0383",
+  "hotelId": "H-019",
+  "number": "103",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0384",
+  "hotelId": "H-019",
+  "number": "104",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0385",
+  "hotelId": "H-019",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 39000,
+  "active": true
+ },
+ {
+  "_id": "R-0386",
+  "hotelId": "H-019",
+  "number": "201",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 43000,
+  "active": true
+ },
+ {
+  "_id": "R-0387",
+  "hotelId": "H-019",
+  "number": "202",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 39000,
+  "active": true
+ },
+ {
+  "_id": "R-0388",
+  "hotelId": "H-019",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0389",
+  "hotelId": "H-019",
+  "number": "204",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 38000,
+  "active": false
+ },
+ {
+  "_id": "R-0390",
+  "hotelId": "H-019",
+  "number": "205",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 39000,
+  "active": true
+ },
+ {
+  "_id": "R-0391",
+  "hotelId": "H-019",
+  "number": "301",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0392",
+  "hotelId": "H-019",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0393",
+  "hotelId": "H-019",
+  "number": "303",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0394",
+  "hotelId": "H-019",
+  "number": "304",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": false
+ },
+ {
+  "_id": "R-0395",
+  "hotelId": "H-019",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0396",
+  "hotelId": "H-019",
+  "number": "401",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0397",
+  "hotelId": "H-019",
+  "number": "402",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0398",
+  "hotelId": "H-019",
+  "number": "403",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0399",
+  "hotelId": "H-019",
+  "number": "404",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0400",
+  "hotelId": "H-019",
+  "number": "405",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 40000,
+  "active": true
+ },
+ {
+  "_id": "R-0401",
+  "hotelId": "H-020",
+  "number": "101",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0402",
+  "hotelId": "H-020",
+  "number": "102",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0403",
+  "hotelId": "H-020",
+  "number": "103",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 24000,
+  "active": false
+ },
+ {
+  "_id": "R-0404",
+  "hotelId": "H-020",
+  "number": "104",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 18000,
+  "active": false
+ },
+ {
+  "_id": "R-0405",
+  "hotelId": "H-020",
+  "number": "105",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0406",
+  "hotelId": "H-020",
+  "number": "201",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0407",
+  "hotelId": "H-020",
+  "number": "202",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0408",
+  "hotelId": "H-020",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0409",
+  "hotelId": "H-020",
+  "number": "204",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0410",
+  "hotelId": "H-020",
+  "number": "205",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0411",
+  "hotelId": "H-020",
+  "number": "301",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0412",
+  "hotelId": "H-020",
+  "number": "302",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0413",
+  "hotelId": "H-020",
+  "number": "303",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0414",
+  "hotelId": "H-020",
+  "number": "304",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": false
+ },
+ {
+  "_id": "R-0415",
+  "hotelId": "H-020",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0416",
+  "hotelId": "H-020",
+  "number": "401",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0417",
+  "hotelId": "H-020",
+  "number": "402",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 40000,
+  "active": true
+ },
+ {
+  "_id": "R-0418",
+  "hotelId": "H-020",
+  "number": "403",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0419",
+  "hotelId": "H-020",
+  "number": "404",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0420",
+  "hotelId": "H-020",
+  "number": "405",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 18000,
+  "active": true
+ },
+ {
+  "_id": "R-0421",
+  "hotelId": "H-021",
+  "number": "101",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0422",
+  "hotelId": "H-021",
+  "number": "102",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0423",
+  "hotelId": "H-021",
+  "number": "103",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0424",
+  "hotelId": "H-021",
+  "number": "104",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0425",
+  "hotelId": "H-021",
+  "number": "105",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0426",
+  "hotelId": "H-021",
+  "number": "201",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0427",
+  "hotelId": "H-021",
+  "number": "202",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0428",
+  "hotelId": "H-021",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 21000,
+  "active": true
+ },
+ {
+  "_id": "R-0429",
+  "hotelId": "H-021",
+  "number": "204",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": false
+ },
+ {
+  "_id": "R-0430",
+  "hotelId": "H-021",
+  "number": "205",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0431",
+  "hotelId": "H-021",
+  "number": "301",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0432",
+  "hotelId": "H-021",
+  "number": "302",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0433",
+  "hotelId": "H-021",
+  "number": "303",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0434",
+  "hotelId": "H-021",
+  "number": "304",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0435",
+  "hotelId": "H-021",
+  "number": "305",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 22000,
+  "active": true
+ },
+ {
+  "_id": "R-0436",
+  "hotelId": "H-021",
+  "number": "401",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0437",
+  "hotelId": "H-021",
+  "number": "402",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 25000,
+  "active": true
+ },
+ {
+  "_id": "R-0438",
+  "hotelId": "H-021",
+  "number": "403",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0439",
+  "hotelId": "H-021",
+  "number": "404",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 40000,
+  "active": true
+ },
+ {
+  "_id": "R-0440",
+  "hotelId": "H-021",
+  "number": "405",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0441",
+  "hotelId": "H-022",
+  "number": "101",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0442",
+  "hotelId": "H-022",
+  "number": "102",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0443",
+  "hotelId": "H-022",
+  "number": "103",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0444",
+  "hotelId": "H-022",
+  "number": "104",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0445",
+  "hotelId": "H-022",
+  "number": "105",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 23000,
+  "active": true
+ },
+ {
+  "_id": "R-0446",
+  "hotelId": "H-022",
+  "number": "201",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0447",
+  "hotelId": "H-022",
+  "number": "202",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 35000,
+  "active": true
+ },
+ {
+  "_id": "R-0448",
+  "hotelId": "H-022",
+  "number": "203",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0449",
+  "hotelId": "H-022",
+  "number": "204",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0450",
+  "hotelId": "H-022",
+  "number": "205",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0451",
+  "hotelId": "H-022",
+  "number": "301",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 26000,
+  "active": true
+ },
+ {
+  "_id": "R-0452",
+  "hotelId": "H-022",
+  "number": "302",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 24000,
+  "active": true
+ },
+ {
+  "_id": "R-0453",
+  "hotelId": "H-022",
+  "number": "303",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 27000,
+  "active": true
+ },
+ {
+  "_id": "R-0454",
+  "hotelId": "H-022",
+  "number": "304",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0455",
+  "hotelId": "H-022",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": false
+ },
+ {
+  "_id": "R-0456",
+  "hotelId": "H-022",
+  "number": "401",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 42000,
+  "active": true
+ },
+ {
+  "_id": "R-0457",
+  "hotelId": "H-022",
+  "number": "402",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0458",
+  "hotelId": "H-022",
+  "number": "403",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0459",
+  "hotelId": "H-022",
+  "number": "404",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 43000,
+  "active": true
+ },
+ {
+  "_id": "R-0460",
+  "hotelId": "H-022",
+  "number": "405",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 19000,
+  "active": true
+ },
+ {
+  "_id": "R-0461",
+  "hotelId": "H-023",
+  "number": "101",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 41000,
+  "active": true
+ },
+ {
+  "_id": "R-0462",
+  "hotelId": "H-023",
+  "number": "102",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0463",
+  "hotelId": "H-023",
+  "number": "103",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 37000,
+  "active": true
+ },
+ {
+  "_id": "R-0464",
+  "hotelId": "H-023",
+  "number": "104",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0465",
+  "hotelId": "H-023",
+  "number": "105",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 36000,
+  "active": true
+ },
+ {
+  "_id": "R-0466",
+  "hotelId": "H-023",
+  "number": "201",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 39000,
+  "active": true
+ },
+ {
+  "_id": "R-0467",
+  "hotelId": "H-023",
+  "number": "202",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0468",
+  "hotelId": "H-023",
+  "number": "203",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0469",
+  "hotelId": "H-023",
+  "number": "204",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 34000,
+  "active": true
+ },
+ {
+  "_id": "R-0470",
+  "hotelId": "H-023",
+  "number": "205",
+  "type": "suite",
+  "capacity": 3,
+  "nightlyKzt": 40000,
+  "active": true
+ },
+ {
+  "_id": "R-0471",
+  "hotelId": "H-023",
+  "number": "301",
+  "type": "twin",
+  "capacity": 2,
+  "nightlyKzt": 30000,
+  "active": true
+ },
+ {
+  "_id": "R-0472",
+  "hotelId": "H-023",
+  "number": "302",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 28000,
+  "active": true
+ },
+ {
+  "_id": "R-0473",
+  "hotelId": "H-023",
+  "number": "303",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 32000,
+  "active": true
+ },
+ {
+  "_id": "R-0474",
+  "hotelId": "H-023",
+  "number": "304",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 33000,
+  "active": true
+ },
+ {
+  "_id": "R-0475",
+  "hotelId": "H-023",
+  "number": "305",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 29000,
+  "active": true
+ },
+ {
+  "_id": "R-0476",
+  "hotelId": "H-023",
+  "number": "401",
+  "type": "single",
+  "capacity": 1,
+  "nightlyKzt": 35000,
+  "active": false
+ },
+ {
+  "_id": "R-0477",
+  "hotelId": "H-023",
+  "number": "402",
+  "type": "family",
+  "capacity": 4,
+  "nightlyKzt": 44000,
+  "active": true
+ },
+ {
+  "_id": "R-0478",
+  "hotelId": "H-023",
+  "number": "403",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 39000,
+  "active": true
+ },
+ {
+  "_id": "R-0479",
+  "hotelId": "H-023",
+  "number": "404",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 31000,
+  "active": true
+ },
+ {
+  "_id": "R-0480",
+  "hotelId": "H-023",
+  "number": "405",
+  "type": "double",
+  "capacity": 2,
+  "nightlyKzt": 37000,
+  "active": true
+ }
+]

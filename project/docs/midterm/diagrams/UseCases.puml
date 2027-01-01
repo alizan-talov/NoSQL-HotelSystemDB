@@ -1,0 +1,45 @@
+@startuml
+scale 2.5
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam DefaultFontName Liberation Sans
+skinparam DefaultFontSize 16
+skinparam actorFontColor #163B55
+skinparam actorBorderColor #163B55
+skinparam usecaseBorderColor #117363
+skinparam usecaseBackgroundColor #F1F9F6
+skinparam usecaseFontColor #163B55
+skinparam rectangleBorderColor #86A2B3
+skinparam ArrowColor #5B7789
+skinparam nodesep 16
+skinparam ranksep 19
+left to right direction
+actor Guest as g
+actor "Hotel staff" as a
+rectangle "Hotel booking platform" {
+usecase "O10  Register by email" as u10
+usecase "O3  Rank hotels by city" as u3
+usecase "O6  Read hotel policy" as u6
+usecase "O2  Check room availability" as u2
+usecase "O1  Confirm a stay" as u1
+usecase "O4  Cancel a booking" as u4
+usecase "O5  Read trip history" as u5
+usecase "O7  Publish a review" as u7
+usecase "O8  Read recent reviews" as u8
+usecase "O9  Record checkout" as u9
+usecase "O11  Change the current rate" as u11
+}
+g -- u10
+g -- u3
+g -- u6
+g -- u2
+g -- u1
+g -- u4
+g -- u5
+g -- u7
+g -- u8
+u2 -[hidden]right- u9
+u4 -[hidden]right- u11
+u9 -- a
+u11 -- a
+@enduml

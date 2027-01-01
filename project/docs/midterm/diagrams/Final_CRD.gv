@@ -1,0 +1,20 @@
+digraph CRD {
+graph [layout=neato, bgcolor="white", pad="0.05", splines=line, overlap=true, outputorder=edgesfirst, margin=0];
+node [fontname="Liberation Sans" shape=plain pin=true];
+edge [arrowsize=0.73, color="#45617A", penwidth=1.7, arrowhead=vee];
+H [pos="1.37500,3.79167!", label=<<TABLE BORDER="1" COLOR="#163B55" CELLSPACING="0" CELLBORDER="0" CELLPADDING="7" BGCOLOR="#F6F9FC"><TR><TD BGCOLOR="#163B55" ALIGN="LEFT" WIDTH="193" CELLPADDING="7"><FONT FACE="Liberation Sans Bold" COLOR="#ffffff" POINT-SIZE="16">hotels</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#152B40">_id, name, city, address<BR ALIGN="LEFT"/>policy { ... }<BR ALIGN="LEFT"/>rating { sum, count, avg }<BR ALIGN="LEFT"/></FONT></TD></TR></TABLE>>];
+R [pos="5.38889,3.79167!", label=<<TABLE BORDER="1" COLOR="#163B55" CELLSPACING="0" CELLBORDER="0" CELLPADDING="7" BGCOLOR="#F6F9FC"><TR><TD BGCOLOR="#163B55" ALIGN="LEFT" WIDTH="193" CELLPADDING="7"><FONT FACE="Liberation Sans Bold" COLOR="#ffffff" POINT-SIZE="16">rooms</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#152B40">_id, hotelId, number,<BR ALIGN="LEFT"/>type, capacity,<BR ALIGN="LEFT"/>nightlyKzt, active<BR ALIGN="LEFT"/></FONT></TD></TR></TABLE>>];
+G [pos="9.40278,3.79167!", label=<<TABLE BORDER="1" COLOR="#163B55" CELLSPACING="0" CELLBORDER="0" CELLPADDING="7" BGCOLOR="#F6F9FC"><TR><TD BGCOLOR="#163B55" ALIGN="LEFT" WIDTH="193" CELLPADDING="7"><FONT FACE="Liberation Sans Bold" COLOR="#ffffff" POINT-SIZE="16">guests</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#152B40">_id, fullName,<BR ALIGN="LEFT"/>email, joinedAt<BR ALIGN="LEFT"/></FONT></TD></TR></TABLE>>];
+V [pos="3.06944,0.94444!", label=<<TABLE BORDER="1" COLOR="#136961" CELLSPACING="0" CELLBORDER="0" CELLPADDING="7" BGCOLOR="#F6F9FC"><TR><TD BGCOLOR="#136961" ALIGN="LEFT" WIDTH="222" CELLPADDING="7"><FONT FACE="Liberation Sans Bold" COLOR="#ffffff" POINT-SIZE="16">reviews</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#152B40">_id, bookingId, hotelId,<BR ALIGN="LEFT"/>score, body, createdAt<BR ALIGN="LEFT"/></FONT></TD></TR></TABLE>>];
+B [pos="7.65278,0.94444!", label=<<TABLE BORDER="1" COLOR="#136961" CELLSPACING="0" CELLBORDER="0" CELLPADDING="7" BGCOLOR="#F6F9FC"><TR><TD BGCOLOR="#136961" ALIGN="LEFT" WIDTH="260" CELLPADDING="7"><FONT FACE="Liberation Sans Bold" COLOR="#ffffff" POINT-SIZE="16">bookings</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#152B40">_id, guestId, roomId, status,<BR ALIGN="LEFT"/>checkIn, checkOut, createdAt,<BR ALIGN="LEFT"/>nights [1..30], stay { ... }<BR ALIGN="LEFT"/></FONT></TD></TR></TABLE>>];
+R -> H;
+V -> H;
+B -> R;
+B -> G;
+V -> B;
+lab0 [pos="3.37500,3.79167!", label=<<TABLE BGCOLOR="white" BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT FACE="Liberation Sans Bold" COLOR="#224D62" POINT-SIZE="14">N : 1</FONT></TD></TR></TABLE>>];
+lab1 [pos="2.22222,2.37500!", label=<<TABLE BGCOLOR="white" BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT FACE="Liberation Sans Bold" COLOR="#224D62" POINT-SIZE="14">N : 1</FONT></TD></TR></TABLE>>];
+lab2 [pos="6.52778,2.37500!", label=<<TABLE BGCOLOR="white" BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT FACE="Liberation Sans Bold" COLOR="#224D62" POINT-SIZE="14">N : 1</FONT></TD></TR></TABLE>>];
+lab3 [pos="8.52778,2.37500!", label=<<TABLE BGCOLOR="white" BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT FACE="Liberation Sans Bold" COLOR="#224D62" POINT-SIZE="14">N : 1</FONT></TD></TR></TABLE>>];
+lab4 [pos="5.12500,0.94444!", label=<<TABLE BGCOLOR="white" BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT FACE="Liberation Sans Bold" COLOR="#224D62" POINT-SIZE="14">0..1 : 1</FONT></TD></TR></TABLE>>];
+}

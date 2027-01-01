@@ -1,0 +1,39 @@
+@startuml
+scale 2.5
+hide footbox
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam DefaultFontName Liberation Sans
+skinparam DefaultFontSize 16
+skinparam ArrowColor #0D685B
+skinparam ArrowFontColor #142F46
+skinparam ArrowFontSize 16
+skinparam ParticipantBackgroundColor #F1F6F8
+skinparam ParticipantBorderColor #24546D
+skinparam ParticipantFontSize 18
+skinparam SequenceLifeLineBorderColor #849EAD
+skinparam SequenceGroupBackgroundColor #F1F7F6
+skinparam SequenceGroupBorderColor #7795A6
+skinparam ParticipantPadding 35
+skinparam BoxPadding 8
+actor Guest
+participant "Booking service (Q04)" as S
+database "MongoDB" as M
+Guest -> S : Confirm room 305 for two people\n7 to 9 January 2027
+S -> M : guests.findOne(G-1042)
+M --> S : Guest ID or no match
+S -> M : rooms.aggregate: match offer and\nlook up the hotel by hotelId
+M --> S : Quoted stay or no match
+alt guest or offer missing
+  S --> Guest : Refresh the offer or sign in
+else guest and offer found
+  S -> M : bookings.insertOne(stay, nights, status)\nwith majority acknowledgement
+  alt both nights free
+    M --> S : Acknowledged booking ID
+    S --> Guest : Two nights confirmed for 64,000 KZT
+  else another booking took a night
+    M --> S : E11000 on one_confirmed_room_night
+    S --> Guest : Room unavailable. Select new dates.
+  end
+end
+@enduml

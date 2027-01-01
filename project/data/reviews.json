@@ -1,0 +1,8002 @@
+[
+ {
+  "_id": "V-260816-042",
+  "bookingId": "B-260814-0182",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The courtyard was quiet. The desk lamp in room 305 was dim.",
+  "createdAt": {
+   "$date": "2026-08-16T11:40:00Z"
+  }
+ },
+ {
+  "_id": "V-260618-1001",
+  "bookingId": "B-260612-12243",
+  "hotelId": "H-009",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-06-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260430-1002",
+  "bookingId": "B-260427-10778",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-04-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260522-1003",
+  "bookingId": "B-260518-12831",
+  "hotelId": "H-004",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-05-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260602-1004",
+  "bookingId": "B-260528-12352",
+  "hotelId": "H-021",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-06-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261127-1005",
+  "bookingId": "B-261126-14694",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-11-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260331-1006",
+  "bookingId": "B-260328-14347",
+  "hotelId": "H-009",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-03-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260630-1007",
+  "bookingId": "B-260626-10846",
+  "hotelId": "H-017",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-06-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260618-1008",
+  "bookingId": "B-260615-11239",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-06-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260718-1009",
+  "bookingId": "B-260715-10206",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 209.",
+  "createdAt": {
+   "$date": "2026-07-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260317-1010",
+  "bookingId": "B-260315-13626",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-03-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260507-1011",
+  "bookingId": "B-260505-11862",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-05-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261019-1012",
+  "bookingId": "B-261015-11347",
+  "hotelId": "H-013",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-10-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260611-1013",
+  "bookingId": "B-260610-10805",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 216.",
+  "createdAt": {
+   "$date": "2026-06-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260323-1014",
+  "bookingId": "B-260321-13992",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-03-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260502-1015",
+  "bookingId": "B-260427-13222",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-05-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260930-1016",
+  "bookingId": "B-260928-10304",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-09-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260828-1017",
+  "bookingId": "B-260823-14698",
+  "hotelId": "H-008",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-08-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261026-1018",
+  "bookingId": "B-261019-12860",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 210.",
+  "createdAt": {
+   "$date": "2026-10-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260801-1019",
+  "bookingId": "B-260729-10512",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-08-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260904-1020",
+  "bookingId": "B-260831-11986",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-09-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261120-1021",
+  "bookingId": "B-261116-12193",
+  "hotelId": "H-013",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-11-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260319-1022",
+  "bookingId": "B-260316-14062",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-03-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260703-1023",
+  "bookingId": "B-260630-13496",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-07-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261110-1024",
+  "bookingId": "B-261107-12325",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-11-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260912-1025",
+  "bookingId": "B-260911-13791",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-09-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260526-1026",
+  "bookingId": "B-260524-11910",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-05-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261126-1027",
+  "bookingId": "B-261124-11961",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 214.",
+  "createdAt": {
+   "$date": "2026-11-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260707-1028",
+  "bookingId": "B-260706-11721",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-07-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260628-1029",
+  "bookingId": "B-260626-11252",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-06-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260922-1030",
+  "bookingId": "B-260920-14422",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-09-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261225-1031",
+  "bookingId": "B-261221-14732",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 212.",
+  "createdAt": {
+   "$date": "2026-12-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260926-1032",
+  "bookingId": "B-260924-10711",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-09-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260405-1033",
+  "bookingId": "B-260404-11605",
+  "hotelId": "H-006",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-04-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261120-1034",
+  "bookingId": "B-261115-12472",
+  "hotelId": "H-019",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-11-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261029-1035",
+  "bookingId": "B-261027-10698",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-10-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260521-1036",
+  "bookingId": "B-260519-12530",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-05-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261128-1037",
+  "bookingId": "B-261125-11825",
+  "hotelId": "H-018",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-11-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260830-1038",
+  "bookingId": "B-260825-12764",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-08-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261206-1039",
+  "bookingId": "B-261203-13599",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-12-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260606-1040",
+  "bookingId": "B-260604-12999",
+  "hotelId": "H-019",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-06-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261117-1041",
+  "bookingId": "B-261116-14113",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-11-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261224-1042",
+  "bookingId": "B-261222-14035",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-12-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260329-1043",
+  "bookingId": "B-260326-11539",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-03-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260518-1044",
+  "bookingId": "B-260517-14684",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 213.",
+  "createdAt": {
+   "$date": "2026-05-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260718-1045",
+  "bookingId": "B-260716-13782",
+  "hotelId": "H-005",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-07-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261124-1046",
+  "bookingId": "B-261120-13667",
+  "hotelId": "H-017",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-11-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260328-1047",
+  "bookingId": "B-260326-13210",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-03-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260827-1048",
+  "bookingId": "B-260826-11122",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-08-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261001-1049",
+  "bookingId": "B-260929-10926",
+  "hotelId": "H-017",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-10-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261018-1050",
+  "bookingId": "B-261017-13379",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-10-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261109-1051",
+  "bookingId": "B-261103-11205",
+  "hotelId": "H-012",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-11-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260924-1052",
+  "bookingId": "B-260921-10694",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-09-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260331-1053",
+  "bookingId": "B-260328-11382",
+  "hotelId": "H-001",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-03-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261201-1054",
+  "bookingId": "B-261129-12872",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-12-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260513-1055",
+  "bookingId": "B-260509-11952",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-05-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260906-1056",
+  "bookingId": "B-260903-13068",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-09-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260804-1057",
+  "bookingId": "B-260803-10725",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-08-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260614-1058",
+  "bookingId": "B-260612-14502",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-06-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261130-1059",
+  "bookingId": "B-261126-11459",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-11-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261109-1060",
+  "bookingId": "B-261107-12810",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-11-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260413-1061",
+  "bookingId": "B-260411-13523",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-04-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260706-1062",
+  "bookingId": "B-260705-13378",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-07-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260615-1063",
+  "bookingId": "B-260612-13460",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-06-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261214-1064",
+  "bookingId": "B-261212-14134",
+  "hotelId": "H-006",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-12-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260324-1065",
+  "bookingId": "B-260322-13327",
+  "hotelId": "H-019",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-03-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261203-1066",
+  "bookingId": "B-261129-13266",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-12-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260623-1067",
+  "bookingId": "B-260621-14441",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-06-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260720-1068",
+  "bookingId": "B-260718-12226",
+  "hotelId": "H-006",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-07-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261028-1069",
+  "bookingId": "B-261025-12639",
+  "hotelId": "H-013",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-10-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261113-1070",
+  "bookingId": "B-261111-11627",
+  "hotelId": "H-008",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-11-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261208-1071",
+  "bookingId": "B-261206-14214",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-12-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260827-1072",
+  "bookingId": "B-260821-12198",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-08-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260912-1073",
+  "bookingId": "B-260908-13098",
+  "hotelId": "H-022",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-09-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261101-1074",
+  "bookingId": "B-261026-10998",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-11-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260613-1075",
+  "bookingId": "B-260611-10340",
+  "hotelId": "H-004",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-06-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260320-1076",
+  "bookingId": "B-260317-10933",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 212.",
+  "createdAt": {
+   "$date": "2026-03-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260815-1077",
+  "bookingId": "B-260813-10793",
+  "hotelId": "H-006",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-08-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260509-1078",
+  "bookingId": "B-260507-10060",
+  "hotelId": "H-017",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-05-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261212-1079",
+  "bookingId": "B-261208-10204",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-12-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260628-1080",
+  "bookingId": "B-260626-11976",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-06-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260809-1081",
+  "bookingId": "B-260808-12570",
+  "hotelId": "H-022",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-08-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261115-1082",
+  "bookingId": "B-261112-13385",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-11-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260605-1083",
+  "bookingId": "B-260531-11184",
+  "hotelId": "H-015",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-06-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260914-1084",
+  "bookingId": "B-260911-14432",
+  "hotelId": "H-003",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-09-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260414-1085",
+  "bookingId": "B-260411-14054",
+  "hotelId": "H-008",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-04-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260928-1086",
+  "bookingId": "B-260926-10614",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 213.",
+  "createdAt": {
+   "$date": "2026-09-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260506-1087",
+  "bookingId": "B-260502-10168",
+  "hotelId": "H-012",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-05-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260412-1088",
+  "bookingId": "B-260409-10179",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-04-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260528-1089",
+  "bookingId": "B-260527-10573",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-05-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260509-1090",
+  "bookingId": "B-260507-12638",
+  "hotelId": "H-017",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-05-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260424-1091",
+  "bookingId": "B-260422-13775",
+  "hotelId": "H-006",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-04-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261120-1092",
+  "bookingId": "B-261114-12728",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-11-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260430-1093",
+  "bookingId": "B-260427-11457",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-04-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261009-1094",
+  "bookingId": "B-261007-11312",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-10-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260804-1095",
+  "bookingId": "B-260801-10320",
+  "hotelId": "H-022",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-08-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260724-1096",
+  "bookingId": "B-260721-13825",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-07-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260608-1097",
+  "bookingId": "B-260602-11139",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-06-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260601-1098",
+  "bookingId": "B-260528-13014",
+  "hotelId": "H-021",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-06-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260424-1099",
+  "bookingId": "B-260422-12192",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-04-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260505-1100",
+  "bookingId": "B-260502-11416",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-05-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260902-1101",
+  "bookingId": "B-260829-13172",
+  "hotelId": "H-017",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-09-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260526-1102",
+  "bookingId": "B-260525-11893",
+  "hotelId": "H-009",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-05-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260616-1103",
+  "bookingId": "B-260612-14055",
+  "hotelId": "H-008",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-06-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260808-1104",
+  "bookingId": "B-260803-10341",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-08-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260327-1105",
+  "bookingId": "B-260324-12360",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-03-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260414-1106",
+  "bookingId": "B-260412-14581",
+  "hotelId": "H-019",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-04-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260529-1107",
+  "bookingId": "B-260527-11751",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-05-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260826-1108",
+  "bookingId": "B-260825-12646",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-08-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260909-1109",
+  "bookingId": "B-260905-14196",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-09-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260329-1110",
+  "bookingId": "B-260327-11582",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-03-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261017-1111",
+  "bookingId": "B-261013-11846",
+  "hotelId": "H-010",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-10-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260808-1112",
+  "bookingId": "B-260802-12175",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-08-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260510-1113",
+  "bookingId": "B-260508-11470",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 213.",
+  "createdAt": {
+   "$date": "2026-05-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261026-1114",
+  "bookingId": "B-261020-12706",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-10-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261129-1115",
+  "bookingId": "B-261127-12531",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-11-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261222-1116",
+  "bookingId": "B-261220-12932",
+  "hotelId": "H-018",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-12-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260807-1117",
+  "bookingId": "B-260804-13587",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-08-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261108-1118",
+  "bookingId": "B-261104-11069",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-11-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260802-1119",
+  "bookingId": "B-260731-14727",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-08-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260924-1120",
+  "bookingId": "B-260922-14430",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-09-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260416-1121",
+  "bookingId": "B-260415-11655",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-04-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260405-1122",
+  "bookingId": "B-260403-11277",
+  "hotelId": "H-012",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-04-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260805-1123",
+  "bookingId": "B-260801-11371",
+  "hotelId": "H-018",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-08-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261207-1124",
+  "bookingId": "B-261205-13324",
+  "hotelId": "H-013",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-12-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260601-1125",
+  "bookingId": "B-260530-10335",
+  "hotelId": "H-008",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-06-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260507-1126",
+  "bookingId": "B-260505-10015",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-05-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261130-1127",
+  "bookingId": "B-261127-11228",
+  "hotelId": "H-007",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-11-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261223-1128",
+  "bookingId": "B-261221-10785",
+  "hotelId": "H-015",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-12-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260705-1129",
+  "bookingId": "B-260702-12488",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-07-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260921-1130",
+  "bookingId": "B-260918-12022",
+  "hotelId": "H-016",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-09-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260508-1131",
+  "bookingId": "B-260507-14338",
+  "hotelId": "H-023",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-05-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261211-1132",
+  "bookingId": "B-261206-13293",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-12-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260703-1133",
+  "bookingId": "B-260630-14437",
+  "hotelId": "H-016",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-07-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260810-1134",
+  "bookingId": "B-260808-14096",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 213.",
+  "createdAt": {
+   "$date": "2026-08-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260811-1135",
+  "bookingId": "B-260808-12644",
+  "hotelId": "H-016",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-08-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261020-1136",
+  "bookingId": "B-261019-14401",
+  "hotelId": "H-020",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-10-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261012-1137",
+  "bookingId": "B-261011-11856",
+  "hotelId": "H-018",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-10-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261023-1138",
+  "bookingId": "B-261018-11705",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-10-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260920-1139",
+  "bookingId": "B-260915-12009",
+  "hotelId": "H-006",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-09-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261003-1140",
+  "bookingId": "B-260930-14327",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-10-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260616-1141",
+  "bookingId": "B-260613-14115",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-06-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260523-1142",
+  "bookingId": "B-260522-11002",
+  "hotelId": "H-018",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-05-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260930-1143",
+  "bookingId": "B-260928-13711",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-09-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260718-1144",
+  "bookingId": "B-260715-12826",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-07-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260911-1145",
+  "bookingId": "B-260909-11808",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-09-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261018-1146",
+  "bookingId": "B-261016-12679",
+  "hotelId": "H-008",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-10-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260428-1147",
+  "bookingId": "B-260425-10866",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-04-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261222-1148",
+  "bookingId": "B-261220-11759",
+  "hotelId": "H-013",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-12-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260605-1149",
+  "bookingId": "B-260602-10413",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-06-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261117-1150",
+  "bookingId": "B-261110-12080",
+  "hotelId": "H-009",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-11-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260615-1151",
+  "bookingId": "B-260611-14364",
+  "hotelId": "H-022",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-06-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260407-1152",
+  "bookingId": "B-260405-14514",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-04-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260512-1153",
+  "bookingId": "B-260510-14277",
+  "hotelId": "H-004",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-05-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260926-1154",
+  "bookingId": "B-260924-11137",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-09-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261115-1155",
+  "bookingId": "B-261112-11861",
+  "hotelId": "H-006",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-11-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261130-1156",
+  "bookingId": "B-261127-14452",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-11-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260622-1157",
+  "bookingId": "B-260620-14614",
+  "hotelId": "H-012",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-06-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260608-1158",
+  "bookingId": "B-260605-13369",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-06-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261101-1159",
+  "bookingId": "B-261029-10801",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-11-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260417-1160",
+  "bookingId": "B-260415-11939",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-04-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260509-1161",
+  "bookingId": "B-260507-13022",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-05-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261102-1162",
+  "bookingId": "B-261031-14362",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 217.",
+  "createdAt": {
+   "$date": "2026-11-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260801-1163",
+  "bookingId": "B-260729-11177",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-08-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260729-1164",
+  "bookingId": "B-260727-11281",
+  "hotelId": "H-008",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-07-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261111-1165",
+  "bookingId": "B-261110-12426",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-11-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260714-1166",
+  "bookingId": "B-260711-14789",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-07-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260312-1167",
+  "bookingId": "B-260311-10522",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-03-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261126-1168",
+  "bookingId": "B-261121-13485",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-11-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260609-1169",
+  "bookingId": "B-260604-10593",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-06-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260525-1170",
+  "bookingId": "B-260522-12502",
+  "hotelId": "H-023",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-05-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260531-1171",
+  "bookingId": "B-260529-12519",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-05-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260818-1172",
+  "bookingId": "B-260817-10138",
+  "hotelId": "H-018",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-08-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260512-1173",
+  "bookingId": "B-260510-12247",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-05-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261107-1174",
+  "bookingId": "B-261105-12088",
+  "hotelId": "H-011",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-11-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260421-1175",
+  "bookingId": "B-260419-13979",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-04-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260924-1176",
+  "bookingId": "B-260921-13364",
+  "hotelId": "H-020",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-09-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260617-1177",
+  "bookingId": "B-260614-14324",
+  "hotelId": "H-041",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-06-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260614-1178",
+  "bookingId": "B-260612-13613",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-06-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260330-1179",
+  "bookingId": "B-260326-11004",
+  "hotelId": "H-019",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-03-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261208-1180",
+  "bookingId": "B-261203-12228",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-12-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260525-1181",
+  "bookingId": "B-260520-11042",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-05-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260821-1182",
+  "bookingId": "B-260817-13182",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-08-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261020-1183",
+  "bookingId": "B-261018-11755",
+  "hotelId": "H-008",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-10-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260311-1184",
+  "bookingId": "B-260309-11076",
+  "hotelId": "H-010",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-03-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261016-1185",
+  "bookingId": "B-261013-11810",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-10-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260717-1186",
+  "bookingId": "B-260715-14438",
+  "hotelId": "H-003",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-07-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260409-1187",
+  "bookingId": "B-260406-12044",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 213.",
+  "createdAt": {
+   "$date": "2026-04-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260404-1188",
+  "bookingId": "B-260403-14147",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-04-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260518-1189",
+  "bookingId": "B-260515-12817",
+  "hotelId": "H-015",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-05-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261223-1190",
+  "bookingId": "B-261221-12665",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 206.",
+  "createdAt": {
+   "$date": "2026-12-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260819-1191",
+  "bookingId": "B-260814-12399",
+  "hotelId": "H-018",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-08-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260909-1192",
+  "bookingId": "B-260906-10186",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 209.",
+  "createdAt": {
+   "$date": "2026-09-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260510-1193",
+  "bookingId": "B-260508-11157",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-05-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260623-1194",
+  "bookingId": "B-260619-13173",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-06-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260501-1195",
+  "bookingId": "B-260428-13685",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-05-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260711-1196",
+  "bookingId": "B-260705-13770",
+  "hotelId": "H-021",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-07-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261007-1197",
+  "bookingId": "B-261001-11349",
+  "hotelId": "H-017",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-10-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260328-1198",
+  "bookingId": "B-260325-10360",
+  "hotelId": "H-004",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-03-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260701-1199",
+  "bookingId": "B-260627-11940",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-07-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260424-1200",
+  "bookingId": "B-260418-12533",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-04-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260911-1201",
+  "bookingId": "B-260909-10587",
+  "hotelId": "H-010",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-09-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260625-1202",
+  "bookingId": "B-260621-11586",
+  "hotelId": "H-017",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-06-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260304-1203",
+  "bookingId": "B-260301-13235",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-03-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260402-1204",
+  "bookingId": "B-260401-11491",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-04-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260714-1205",
+  "bookingId": "B-260713-12478",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 217.",
+  "createdAt": {
+   "$date": "2026-07-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261115-1206",
+  "bookingId": "B-261113-14111",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-11-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261113-1207",
+  "bookingId": "B-261109-12785",
+  "hotelId": "H-009",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-11-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260617-1208",
+  "bookingId": "B-260615-12703",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-06-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261118-1209",
+  "bookingId": "B-261116-13194",
+  "hotelId": "H-015",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-11-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260819-1210",
+  "bookingId": "B-260816-12181",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-08-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261208-1211",
+  "bookingId": "B-261204-13155",
+  "hotelId": "H-021",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-12-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260711-1212",
+  "bookingId": "B-260710-13920",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-07-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260601-1213",
+  "bookingId": "B-260530-12065",
+  "hotelId": "H-005",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-06-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260922-1214",
+  "bookingId": "B-260919-11273",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-09-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260330-1215",
+  "bookingId": "B-260327-14218",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-03-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260719-1216",
+  "bookingId": "B-260716-12846",
+  "hotelId": "H-041",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-07-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260523-1217",
+  "bookingId": "B-260520-11292",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-05-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260909-1218",
+  "bookingId": "B-260908-13036",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-09-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260512-1219",
+  "bookingId": "B-260508-14103",
+  "hotelId": "H-012",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-05-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260901-1220",
+  "bookingId": "B-260830-11166",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-09-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260715-1221",
+  "bookingId": "B-260711-14009",
+  "hotelId": "H-007",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-07-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260711-1222",
+  "bookingId": "B-260710-12256",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-07-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260615-1223",
+  "bookingId": "B-260611-13144",
+  "hotelId": "H-023",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-06-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260512-1224",
+  "bookingId": "B-260511-14560",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-05-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260806-1225",
+  "bookingId": "B-260801-13867",
+  "hotelId": "H-019",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-08-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260410-1226",
+  "bookingId": "B-260407-12079",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-04-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260304-1227",
+  "bookingId": "B-260303-10535",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-03-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260924-1228",
+  "bookingId": "B-260920-10722",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-09-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260801-1229",
+  "bookingId": "B-260729-12903",
+  "hotelId": "H-008",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-08-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260710-1230",
+  "bookingId": "B-260708-11207",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-07-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260319-1231",
+  "bookingId": "B-260316-12135",
+  "hotelId": "H-004",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-03-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260709-1232",
+  "bookingId": "B-260703-12284",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-07-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260527-1233",
+  "bookingId": "B-260525-14381",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 209.",
+  "createdAt": {
+   "$date": "2026-05-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260620-1234",
+  "bookingId": "B-260614-11282",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-06-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260901-1235",
+  "bookingId": "B-260827-10425",
+  "hotelId": "H-018",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-09-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260713-1236",
+  "bookingId": "B-260709-14145",
+  "hotelId": "H-013",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-07-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260709-1237",
+  "bookingId": "B-260705-11350",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-07-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261102-1238",
+  "bookingId": "B-261031-10125",
+  "hotelId": "H-041",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 212.",
+  "createdAt": {
+   "$date": "2026-11-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261205-1239",
+  "bookingId": "B-261202-13191",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-12-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261107-1240",
+  "bookingId": "B-261104-14060",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 213.",
+  "createdAt": {
+   "$date": "2026-11-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260403-1241",
+  "bookingId": "B-260331-11548",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-04-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261220-1242",
+  "bookingId": "B-261219-12668",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-12-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260324-1243",
+  "bookingId": "B-260322-11209",
+  "hotelId": "H-022",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-03-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260509-1244",
+  "bookingId": "B-260507-12969",
+  "hotelId": "H-012",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-05-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260722-1245",
+  "bookingId": "B-260719-14373",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 210.",
+  "createdAt": {
+   "$date": "2026-07-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260524-1246",
+  "bookingId": "B-260523-14305",
+  "hotelId": "H-019",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-05-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260522-1247",
+  "bookingId": "B-260518-10650",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-05-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260522-1248",
+  "bookingId": "B-260517-10867",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-05-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260801-1249",
+  "bookingId": "B-260727-12067",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-08-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260930-1250",
+  "bookingId": "B-260927-11596",
+  "hotelId": "H-009",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-09-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261222-1251",
+  "bookingId": "B-261221-12617",
+  "hotelId": "H-003",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-12-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260821-1252",
+  "bookingId": "B-260817-12658",
+  "hotelId": "H-018",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-08-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260907-1253",
+  "bookingId": "B-260904-14447",
+  "hotelId": "H-012",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-09-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260717-1254",
+  "bookingId": "B-260715-11256",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-07-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260520-1255",
+  "bookingId": "B-260515-14125",
+  "hotelId": "H-005",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-05-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260821-1256",
+  "bookingId": "B-260820-11768",
+  "hotelId": "H-014",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-08-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260512-1257",
+  "bookingId": "B-260509-12117",
+  "hotelId": "H-005",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-05-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261105-1258",
+  "bookingId": "B-261102-13403",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-11-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260808-1259",
+  "bookingId": "B-260804-14646",
+  "hotelId": "H-009",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-08-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260822-1260",
+  "bookingId": "B-260820-11944",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-08-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260331-1261",
+  "bookingId": "B-260326-10116",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-03-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261224-1262",
+  "bookingId": "B-261219-10502",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-12-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261029-1263",
+  "bookingId": "B-261026-10629",
+  "hotelId": "H-013",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-10-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260322-1264",
+  "bookingId": "B-260319-14568",
+  "hotelId": "H-009",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-03-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261029-1265",
+  "bookingId": "B-261026-12540",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-10-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260604-1266",
+  "bookingId": "B-260601-11883",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-06-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260608-1267",
+  "bookingId": "B-260607-12479",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-06-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260307-1268",
+  "bookingId": "B-260304-10588",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-03-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260717-1269",
+  "bookingId": "B-260712-12780",
+  "hotelId": "H-006",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-07-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260705-1270",
+  "bookingId": "B-260703-14408",
+  "hotelId": "H-001",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-07-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260904-1271",
+  "bookingId": "B-260830-14061",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-09-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260721-1272",
+  "bookingId": "B-260718-10111",
+  "hotelId": "H-008",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-07-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261031-1273",
+  "bookingId": "B-261029-11756",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-10-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260306-1274",
+  "bookingId": "B-260304-10075",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-03-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261019-1275",
+  "bookingId": "B-261018-12053",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-10-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260505-1276",
+  "bookingId": "B-260501-13318",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-05-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260917-1277",
+  "bookingId": "B-260916-11115",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-09-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260510-1278",
+  "bookingId": "B-260507-11827",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-05-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261004-1279",
+  "bookingId": "B-261002-11275",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-10-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260724-1280",
+  "bookingId": "B-260723-14242",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-07-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261210-1281",
+  "bookingId": "B-261208-13002",
+  "hotelId": "H-012",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-12-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260626-1282",
+  "bookingId": "B-260625-13923",
+  "hotelId": "H-004",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-06-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260728-1283",
+  "bookingId": "B-260726-12331",
+  "hotelId": "H-005",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-07-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261005-1284",
+  "bookingId": "B-261002-14256",
+  "hotelId": "H-018",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-10-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261110-1285",
+  "bookingId": "B-261109-13141",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-11-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260511-1286",
+  "bookingId": "B-260506-11212",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-05-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260319-1287",
+  "bookingId": "B-260314-13693",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-03-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260801-1288",
+  "bookingId": "B-260729-11434",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-08-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260413-1289",
+  "bookingId": "B-260410-13911",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-04-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261026-1290",
+  "bookingId": "B-261023-11242",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-10-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260423-1291",
+  "bookingId": "B-260419-10870",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-04-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261013-1292",
+  "bookingId": "B-261010-10999",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-10-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260831-1293",
+  "bookingId": "B-260829-14678",
+  "hotelId": "H-005",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-08-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260629-1294",
+  "bookingId": "B-260628-11936",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-06-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261210-1295",
+  "bookingId": "B-261207-11904",
+  "hotelId": "H-004",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-12-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260322-1296",
+  "bookingId": "B-260320-12123",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 206.",
+  "createdAt": {
+   "$date": "2026-03-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260528-1297",
+  "bookingId": "B-260525-11619",
+  "hotelId": "H-021",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-05-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261208-1298",
+  "bookingId": "B-261207-14162",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-12-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261223-1299",
+  "bookingId": "B-261221-10830",
+  "hotelId": "H-011",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-12-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260728-1300",
+  "bookingId": "B-260726-13486",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 211.",
+  "createdAt": {
+   "$date": "2026-07-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260508-1301",
+  "bookingId": "B-260504-12851",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-05-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260403-1302",
+  "bookingId": "B-260331-11528",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-04-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260721-1303",
+  "bookingId": "B-260716-14288",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-07-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260516-1304",
+  "bookingId": "B-260515-11407",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-05-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260826-1305",
+  "bookingId": "B-260821-12974",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-08-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260720-1306",
+  "bookingId": "B-260715-10200",
+  "hotelId": "H-003",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-07-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260715-1307",
+  "bookingId": "B-260710-13233",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-07-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260516-1308",
+  "bookingId": "B-260514-10201",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-05-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261027-1309",
+  "bookingId": "B-261024-11533",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-10-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261121-1310",
+  "bookingId": "B-261117-10967",
+  "hotelId": "H-017",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-11-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260607-1311",
+  "bookingId": "B-260604-10865",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-06-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261114-1312",
+  "bookingId": "B-261112-13387",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-11-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260617-1313",
+  "bookingId": "B-260615-11656",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-06-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261109-1314",
+  "bookingId": "B-261107-10163",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-11-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260424-1315",
+  "bookingId": "B-260422-12165",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-04-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260404-1316",
+  "bookingId": "B-260401-12884",
+  "hotelId": "H-006",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-04-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260727-1317",
+  "bookingId": "B-260724-11316",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 212.",
+  "createdAt": {
+   "$date": "2026-07-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260718-1318",
+  "bookingId": "B-260715-13563",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-07-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260717-1319",
+  "bookingId": "B-260716-10843",
+  "hotelId": "H-022",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-07-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260501-1320",
+  "bookingId": "B-260426-13954",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-05-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261104-1321",
+  "bookingId": "B-261101-11557",
+  "hotelId": "H-011",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-11-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260614-1322",
+  "bookingId": "B-260607-13609",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-06-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260503-1323",
+  "bookingId": "B-260501-13472",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-05-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260415-1324",
+  "bookingId": "B-260413-11506",
+  "hotelId": "H-005",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-04-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260816-1325",
+  "bookingId": "B-260814-10451",
+  "hotelId": "H-018",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-08-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260914-1326",
+  "bookingId": "B-260910-11969",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-09-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261129-1327",
+  "bookingId": "B-261127-13550",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-11-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260406-1328",
+  "bookingId": "B-260404-11822",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-04-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261124-1329",
+  "bookingId": "B-261123-10911",
+  "hotelId": "H-019",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-11-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261111-1330",
+  "bookingId": "B-261110-11781",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-11-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260713-1331",
+  "bookingId": "B-260710-12276",
+  "hotelId": "H-006",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-07-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260910-1332",
+  "bookingId": "B-260907-13993",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-09-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260921-1333",
+  "bookingId": "B-260917-14644",
+  "hotelId": "H-002",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-09-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261218-1334",
+  "bookingId": "B-261214-14534",
+  "hotelId": "H-014",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-12-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260918-1335",
+  "bookingId": "B-260915-13996",
+  "hotelId": "H-006",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-09-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260519-1336",
+  "bookingId": "B-260515-11788",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-05-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261012-1337",
+  "bookingId": "B-261009-14104",
+  "hotelId": "H-041",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-10-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260518-1338",
+  "bookingId": "B-260514-13076",
+  "hotelId": "H-019",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-05-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261207-1339",
+  "bookingId": "B-261203-13821",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-12-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261029-1340",
+  "bookingId": "B-261023-14314",
+  "hotelId": "H-006",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-10-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261010-1341",
+  "bookingId": "B-261008-13725",
+  "hotelId": "H-012",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-10-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260316-1342",
+  "bookingId": "B-260313-14207",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-03-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260507-1343",
+  "bookingId": "B-260505-11806",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-05-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260818-1344",
+  "bookingId": "B-260813-10346",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-08-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260622-1345",
+  "bookingId": "B-260620-10541",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-06-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260814-1346",
+  "bookingId": "B-260810-10692",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 214.",
+  "createdAt": {
+   "$date": "2026-08-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261207-1347",
+  "bookingId": "B-261205-10058",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-12-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260725-1348",
+  "bookingId": "B-260723-14367",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-07-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260327-1349",
+  "bookingId": "B-260325-10388",
+  "hotelId": "H-003",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-03-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260518-1350",
+  "bookingId": "B-260516-13434",
+  "hotelId": "H-008",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-05-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260409-1351",
+  "bookingId": "B-260406-13395",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-04-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260307-1352",
+  "bookingId": "B-260301-10916",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-03-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260316-1353",
+  "bookingId": "B-260314-10483",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-03-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261125-1354",
+  "bookingId": "B-261122-13438",
+  "hotelId": "H-016",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-11-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261025-1355",
+  "bookingId": "B-261022-13316",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-10-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260923-1356",
+  "bookingId": "B-260922-10389",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-09-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260415-1357",
+  "bookingId": "B-260413-13503",
+  "hotelId": "H-004",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-04-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260603-1358",
+  "bookingId": "B-260602-10959",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-06-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260922-1359",
+  "bookingId": "B-260920-10256",
+  "hotelId": "H-002",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-09-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260321-1360",
+  "bookingId": "B-260315-10010",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-03-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260524-1361",
+  "bookingId": "B-260523-14427",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-05-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260419-1362",
+  "bookingId": "B-260417-10565",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-04-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260715-1363",
+  "bookingId": "B-260713-12159",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-07-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260831-1364",
+  "bookingId": "B-260830-12457",
+  "hotelId": "H-020",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-08-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260616-1365",
+  "bookingId": "B-260613-11134",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 217.",
+  "createdAt": {
+   "$date": "2026-06-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260808-1366",
+  "bookingId": "B-260804-10714",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-08-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260719-1367",
+  "bookingId": "B-260716-14021",
+  "hotelId": "H-011",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-07-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260921-1368",
+  "bookingId": "B-260919-12557",
+  "hotelId": "H-008",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-09-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261115-1369",
+  "bookingId": "B-261113-10103",
+  "hotelId": "H-009",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-11-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260709-1370",
+  "bookingId": "B-260707-11133",
+  "hotelId": "H-009",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-07-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261108-1371",
+  "bookingId": "B-261106-14353",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-11-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260529-1372",
+  "bookingId": "B-260526-11034",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-05-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261225-1373",
+  "bookingId": "B-261223-10117",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 213.",
+  "createdAt": {
+   "$date": "2026-12-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261222-1374",
+  "bookingId": "B-261219-13614",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-12-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261018-1375",
+  "bookingId": "B-261016-13506",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-10-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260318-1376",
+  "bookingId": "B-260315-12307",
+  "hotelId": "H-014",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-03-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260910-1377",
+  "bookingId": "B-260908-14153",
+  "hotelId": "H-014",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-09-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261111-1378",
+  "bookingId": "B-261107-14494",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-11-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261015-1379",
+  "bookingId": "B-261008-10255",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 217.",
+  "createdAt": {
+   "$date": "2026-10-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261125-1380",
+  "bookingId": "B-261122-11738",
+  "hotelId": "H-005",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-11-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261023-1381",
+  "bookingId": "B-261021-14791",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-10-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260708-1382",
+  "bookingId": "B-260705-11180",
+  "hotelId": "H-041",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 220.",
+  "createdAt": {
+   "$date": "2026-07-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260910-1383",
+  "bookingId": "B-260908-14470",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-09-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260606-1384",
+  "bookingId": "B-260601-14586",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-06-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260420-1385",
+  "bookingId": "B-260418-13804",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-04-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260502-1386",
+  "bookingId": "B-260430-13414",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-05-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261210-1387",
+  "bookingId": "B-261206-14428",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-12-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261220-1388",
+  "bookingId": "B-261216-11096",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 214.",
+  "createdAt": {
+   "$date": "2026-12-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261205-1389",
+  "bookingId": "B-261202-14185",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-12-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260626-1390",
+  "bookingId": "B-260625-12683",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-06-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261008-1391",
+  "bookingId": "B-261004-10432",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-10-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260923-1392",
+  "bookingId": "B-260921-13930",
+  "hotelId": "H-004",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-09-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261217-1393",
+  "bookingId": "B-261214-12187",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-12-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260322-1394",
+  "bookingId": "B-260319-11158",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 217.",
+  "createdAt": {
+   "$date": "2026-03-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260601-1395",
+  "bookingId": "B-260529-13181",
+  "hotelId": "H-013",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-06-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261213-1396",
+  "bookingId": "B-261209-12309",
+  "hotelId": "H-008",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-12-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260412-1397",
+  "bookingId": "B-260410-11872",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-04-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260311-1398",
+  "bookingId": "B-260307-11688",
+  "hotelId": "H-022",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-03-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260826-1399",
+  "bookingId": "B-260819-12575",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-08-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260908-1400",
+  "bookingId": "B-260906-12468",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-09-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260406-1401",
+  "bookingId": "B-260405-12425",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-04-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260514-1402",
+  "bookingId": "B-260509-11817",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-05-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261226-1403",
+  "bookingId": "B-261224-10131",
+  "hotelId": "H-003",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-12-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260818-1404",
+  "bookingId": "B-260815-12627",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-08-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260707-1405",
+  "bookingId": "B-260705-12722",
+  "hotelId": "H-007",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-07-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261222-1406",
+  "bookingId": "B-261219-11224",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-12-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260601-1407",
+  "bookingId": "B-260530-12497",
+  "hotelId": "H-008",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-06-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260612-1408",
+  "bookingId": "B-260609-11317",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-06-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260319-1409",
+  "bookingId": "B-260317-14487",
+  "hotelId": "H-016",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-03-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260607-1410",
+  "bookingId": "B-260605-13839",
+  "hotelId": "H-013",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-06-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260829-1411",
+  "bookingId": "B-260826-10484",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-08-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261004-1412",
+  "bookingId": "B-261002-11604",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-10-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260731-1413",
+  "bookingId": "B-260729-10581",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-07-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260626-1414",
+  "bookingId": "B-260625-13357",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-06-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260816-1415",
+  "bookingId": "B-260811-14654",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-08-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261124-1416",
+  "bookingId": "B-261121-11779",
+  "hotelId": "H-016",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-11-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260719-1417",
+  "bookingId": "B-260718-10401",
+  "hotelId": "H-004",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-07-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260719-1418",
+  "bookingId": "B-260716-12180",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-07-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260623-1419",
+  "bookingId": "B-260620-11008",
+  "hotelId": "H-006",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-06-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260608-1420",
+  "bookingId": "B-260606-12552",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-06-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260605-1421",
+  "bookingId": "B-260602-13805",
+  "hotelId": "H-007",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-06-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261217-1422",
+  "bookingId": "B-261215-13761",
+  "hotelId": "H-023",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-12-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261222-1423",
+  "bookingId": "B-261218-10525",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-12-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260310-1424",
+  "bookingId": "B-260307-11326",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-03-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260707-1425",
+  "bookingId": "B-260630-10895",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 217.",
+  "createdAt": {
+   "$date": "2026-07-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260517-1426",
+  "bookingId": "B-260512-12856",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-05-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261217-1427",
+  "bookingId": "B-261214-12565",
+  "hotelId": "H-003",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-12-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260705-1428",
+  "bookingId": "B-260703-14501",
+  "hotelId": "H-001",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-07-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260630-1429",
+  "bookingId": "B-260628-10220",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-06-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261007-1430",
+  "bookingId": "B-261003-10030",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-10-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260720-1431",
+  "bookingId": "B-260718-13391",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-07-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260812-1432",
+  "bookingId": "B-260810-10027",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-08-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261220-1433",
+  "bookingId": "B-261216-10333",
+  "hotelId": "H-007",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-12-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260513-1434",
+  "bookingId": "B-260511-10549",
+  "hotelId": "H-019",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-05-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260804-1435",
+  "bookingId": "B-260802-14549",
+  "hotelId": "H-005",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-08-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261123-1436",
+  "bookingId": "B-261119-11648",
+  "hotelId": "H-006",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-11-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260425-1437",
+  "bookingId": "B-260423-11445",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-04-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260623-1438",
+  "bookingId": "B-260621-14463",
+  "hotelId": "H-008",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-06-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261031-1439",
+  "bookingId": "B-261027-10766",
+  "hotelId": "H-003",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-10-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260709-1440",
+  "bookingId": "B-260708-11898",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-07-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260904-1441",
+  "bookingId": "B-260901-13126",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 211.",
+  "createdAt": {
+   "$date": "2026-09-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260422-1442",
+  "bookingId": "B-260420-11027",
+  "hotelId": "H-008",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-04-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260325-1443",
+  "bookingId": "B-260320-13573",
+  "hotelId": "H-008",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-03-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260710-1444",
+  "bookingId": "B-260706-13967",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 212.",
+  "createdAt": {
+   "$date": "2026-07-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260910-1445",
+  "bookingId": "B-260908-13429",
+  "hotelId": "H-011",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-09-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261019-1446",
+  "bookingId": "B-261017-12089",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-10-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260725-1447",
+  "bookingId": "B-260723-13580",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-07-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261027-1448",
+  "bookingId": "B-261025-11921",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 210.",
+  "createdAt": {
+   "$date": "2026-10-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261028-1449",
+  "bookingId": "B-261026-12463",
+  "hotelId": "H-009",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-10-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261229-1450",
+  "bookingId": "B-261227-12717",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-12-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261225-1451",
+  "bookingId": "B-261223-10242",
+  "hotelId": "H-001",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-12-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261010-1452",
+  "bookingId": "B-261006-14073",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-10-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260509-1453",
+  "bookingId": "B-260507-14413",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-05-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260408-1454",
+  "bookingId": "B-260403-10152",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 209.",
+  "createdAt": {
+   "$date": "2026-04-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260501-1455",
+  "bookingId": "B-260429-11073",
+  "hotelId": "H-012",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-05-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261001-1456",
+  "bookingId": "B-260929-10050",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-10-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260505-1457",
+  "bookingId": "B-260504-10504",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-05-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260607-1458",
+  "bookingId": "B-260603-10963",
+  "hotelId": "H-018",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-06-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261124-1459",
+  "bookingId": "B-261121-10703",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-11-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260717-1460",
+  "bookingId": "B-260712-14759",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-07-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261209-1461",
+  "bookingId": "B-261207-10325",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-12-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260604-1462",
+  "bookingId": "B-260601-14301",
+  "hotelId": "H-015",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-06-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260822-1463",
+  "bookingId": "B-260820-11147",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 213.",
+  "createdAt": {
+   "$date": "2026-08-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260615-1464",
+  "bookingId": "B-260611-10173",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-06-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261230-1465",
+  "bookingId": "B-261227-10859",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-12-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260531-1466",
+  "bookingId": "B-260527-12697",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-05-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260327-1467",
+  "bookingId": "B-260322-10347",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-03-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260625-1468",
+  "bookingId": "B-260619-12528",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-06-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260316-1469",
+  "bookingId": "B-260313-11666",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-03-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260325-1470",
+  "bookingId": "B-260324-10675",
+  "hotelId": "H-015",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-03-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260929-1471",
+  "bookingId": "B-260926-13372",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-09-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261119-1472",
+  "bookingId": "B-261117-13071",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-11-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261221-1473",
+  "bookingId": "B-261214-14045",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-12-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260413-1474",
+  "bookingId": "B-260411-11670",
+  "hotelId": "H-041",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-04-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261121-1475",
+  "bookingId": "B-261118-11405",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-11-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260612-1476",
+  "bookingId": "B-260610-14057",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 210.",
+  "createdAt": {
+   "$date": "2026-06-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261202-1477",
+  "bookingId": "B-261129-12444",
+  "hotelId": "H-022",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-12-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260314-1478",
+  "bookingId": "B-260307-12100",
+  "hotelId": "H-012",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-03-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260620-1479",
+  "bookingId": "B-260616-13689",
+  "hotelId": "H-016",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-06-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260927-1480",
+  "bookingId": "B-260924-13729",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-09-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260909-1481",
+  "bookingId": "B-260905-11543",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-09-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260727-1482",
+  "bookingId": "B-260725-12321",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-07-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260416-1483",
+  "bookingId": "B-260410-11650",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 211.",
+  "createdAt": {
+   "$date": "2026-04-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260530-1484",
+  "bookingId": "B-260527-11219",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-05-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260806-1485",
+  "bookingId": "B-260804-11998",
+  "hotelId": "H-021",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-08-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260709-1486",
+  "bookingId": "B-260701-11083",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-07-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260603-1487",
+  "bookingId": "B-260531-14574",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-06-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260429-1488",
+  "bookingId": "B-260426-12616",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-04-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260907-1489",
+  "bookingId": "B-260904-11942",
+  "hotelId": "H-003",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-09-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260702-1490",
+  "bookingId": "B-260628-13703",
+  "hotelId": "H-009",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-07-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261217-1491",
+  "bookingId": "B-261216-13359",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-12-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260813-1492",
+  "bookingId": "B-260811-10854",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-08-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260921-1493",
+  "bookingId": "B-260917-10049",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-09-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260621-1494",
+  "bookingId": "B-260619-11250",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-06-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260922-1495",
+  "bookingId": "B-260919-13810",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-09-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261117-1496",
+  "bookingId": "B-261114-12623",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-11-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260831-1497",
+  "bookingId": "B-260828-14640",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 212.",
+  "createdAt": {
+   "$date": "2026-08-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260827-1498",
+  "bookingId": "B-260826-14296",
+  "hotelId": "H-041",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 220.",
+  "createdAt": {
+   "$date": "2026-08-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261228-1499",
+  "bookingId": "B-261226-12042",
+  "hotelId": "H-021",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-12-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260314-1500",
+  "bookingId": "B-260313-12800",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-03-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260327-1501",
+  "bookingId": "B-260323-10052",
+  "hotelId": "H-015",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-03-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260808-1502",
+  "bookingId": "B-260806-13021",
+  "hotelId": "H-004",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-08-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261004-1503",
+  "bookingId": "B-261002-12821",
+  "hotelId": "H-016",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-10-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260626-1504",
+  "bookingId": "B-260625-13509",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-06-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260623-1505",
+  "bookingId": "B-260621-12356",
+  "hotelId": "H-008",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-06-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261207-1506",
+  "bookingId": "B-261204-13731",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 210.",
+  "createdAt": {
+   "$date": "2026-12-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261017-1507",
+  "bookingId": "B-261013-11523",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-10-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261120-1508",
+  "bookingId": "B-261116-12699",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-11-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260422-1509",
+  "bookingId": "B-260419-10872",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-04-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261112-1510",
+  "bookingId": "B-261110-14074",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-11-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261022-1511",
+  "bookingId": "B-261021-11575",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-10-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261202-1512",
+  "bookingId": "B-261130-13275",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-12-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260314-1513",
+  "bookingId": "B-260307-11550",
+  "hotelId": "H-022",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-03-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260405-1514",
+  "bookingId": "B-260402-13593",
+  "hotelId": "H-012",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-04-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260306-1515",
+  "bookingId": "B-260304-10863",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-03-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260502-1516",
+  "bookingId": "B-260429-12275",
+  "hotelId": "H-008",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-05-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260406-1517",
+  "bookingId": "B-260404-14656",
+  "hotelId": "H-023",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-04-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260527-1518",
+  "bookingId": "B-260523-12960",
+  "hotelId": "H-016",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-05-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260304-1519",
+  "bookingId": "B-260302-12459",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-03-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260307-1520",
+  "bookingId": "B-260304-12825",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-03-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260819-1521",
+  "bookingId": "B-260817-10808",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-08-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261206-1522",
+  "bookingId": "B-261204-10101",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 206.",
+  "createdAt": {
+   "$date": "2026-12-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261214-1523",
+  "bookingId": "B-261213-11436",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 214.",
+  "createdAt": {
+   "$date": "2026-12-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260501-1524",
+  "bookingId": "B-260429-10420",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-05-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260421-1525",
+  "bookingId": "B-260417-13020",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-04-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260912-1526",
+  "bookingId": "B-260911-12058",
+  "hotelId": "H-003",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-09-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260721-1527",
+  "bookingId": "B-260717-10960",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-07-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260720-1528",
+  "bookingId": "B-260717-14474",
+  "hotelId": "H-008",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-07-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260922-1529",
+  "bookingId": "B-260920-11126",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-09-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260423-1530",
+  "bookingId": "B-260418-10743",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-04-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260621-1531",
+  "bookingId": "B-260620-12277",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-06-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260525-1532",
+  "bookingId": "B-260522-11370",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-05-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260510-1533",
+  "bookingId": "B-260506-10731",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-05-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260804-1534",
+  "bookingId": "B-260802-10752",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 207.",
+  "createdAt": {
+   "$date": "2026-08-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260404-1535",
+  "bookingId": "B-260402-10244",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-04-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260818-1536",
+  "bookingId": "B-260815-11628",
+  "hotelId": "H-019",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-08-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261221-1537",
+  "bookingId": "B-261215-12632",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-12-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260723-1538",
+  "bookingId": "B-260720-13178",
+  "hotelId": "H-006",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-07-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260611-1539",
+  "bookingId": "B-260609-13437",
+  "hotelId": "H-008",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-06-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260730-1540",
+  "bookingId": "B-260726-14005",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-07-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260412-1541",
+  "bookingId": "B-260411-13034",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-04-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260518-1542",
+  "bookingId": "B-260517-10668",
+  "hotelId": "H-020",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-05-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260418-1543",
+  "bookingId": "B-260414-11486",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-04-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260831-1544",
+  "bookingId": "B-260828-10606",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-08-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261203-1545",
+  "bookingId": "B-261129-11877",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-12-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261220-1546",
+  "bookingId": "B-261217-10514",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-12-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260320-1547",
+  "bookingId": "B-260317-13828",
+  "hotelId": "H-022",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-03-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260917-1548",
+  "bookingId": "B-260914-10105",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-09-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260709-1549",
+  "bookingId": "B-260703-13192",
+  "hotelId": "H-008",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-07-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260830-1550",
+  "bookingId": "B-260829-10848",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-08-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260730-1551",
+  "bookingId": "B-260727-10291",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 216.",
+  "createdAt": {
+   "$date": "2026-07-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260526-1552",
+  "bookingId": "B-260524-14660",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-05-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260505-1553",
+  "bookingId": "B-260501-14709",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-05-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260507-1554",
+  "bookingId": "B-260505-14475",
+  "hotelId": "H-008",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-05-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260831-1555",
+  "bookingId": "B-260828-12271",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 216.",
+  "createdAt": {
+   "$date": "2026-08-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260702-1556",
+  "bookingId": "B-260701-14554",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-07-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260530-1557",
+  "bookingId": "B-260529-13986",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 212.",
+  "createdAt": {
+   "$date": "2026-05-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260607-1558",
+  "bookingId": "B-260604-10726",
+  "hotelId": "H-014",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-06-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260416-1559",
+  "bookingId": "B-260413-13510",
+  "hotelId": "H-012",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-04-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261008-1560",
+  "bookingId": "B-261004-11110",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-10-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260718-1561",
+  "bookingId": "B-260716-13454",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-07-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261019-1562",
+  "bookingId": "B-261018-11912",
+  "hotelId": "H-002",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-10-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261212-1563",
+  "bookingId": "B-261209-10965",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-12-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260326-1564",
+  "bookingId": "B-260324-11325",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-03-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260626-1565",
+  "bookingId": "B-260621-12742",
+  "hotelId": "H-007",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-06-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260410-1566",
+  "bookingId": "B-260407-11258",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-04-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260311-1567",
+  "bookingId": "B-260308-14483",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-03-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260623-1568",
+  "bookingId": "B-260620-12203",
+  "hotelId": "H-010",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-06-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260327-1569",
+  "bookingId": "B-260322-12762",
+  "hotelId": "H-008",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-03-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260901-1570",
+  "bookingId": "B-260830-11006",
+  "hotelId": "H-009",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-09-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261102-1571",
+  "bookingId": "B-261029-10476",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-11-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260326-1572",
+  "bookingId": "B-260323-14321",
+  "hotelId": "H-016",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-03-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260910-1573",
+  "bookingId": "B-260906-12822",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-09-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261130-1574",
+  "bookingId": "B-261129-14221",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-11-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260810-1575",
+  "bookingId": "B-260808-11641",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 210.",
+  "createdAt": {
+   "$date": "2026-08-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261210-1576",
+  "bookingId": "B-261208-12874",
+  "hotelId": "H-005",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-12-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260928-1577",
+  "bookingId": "B-260926-12614",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-09-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260411-1578",
+  "bookingId": "B-260407-12285",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-04-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260712-1579",
+  "bookingId": "B-260709-13940",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-07-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260312-1580",
+  "bookingId": "B-260310-14223",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 220.",
+  "createdAt": {
+   "$date": "2026-03-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260912-1581",
+  "bookingId": "B-260910-12547",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 211.",
+  "createdAt": {
+   "$date": "2026-09-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260928-1582",
+  "bookingId": "B-260922-14505",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-09-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260408-1583",
+  "bookingId": "B-260401-14240",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-04-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260720-1584",
+  "bookingId": "B-260716-10294",
+  "hotelId": "H-017",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-07-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260319-1585",
+  "bookingId": "B-260316-14034",
+  "hotelId": "H-019",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-03-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260724-1586",
+  "bookingId": "B-260721-10688",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-07-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261103-1587",
+  "bookingId": "B-261031-12461",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-11-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260330-1588",
+  "bookingId": "B-260326-13764",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-03-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260621-1589",
+  "bookingId": "B-260619-10938",
+  "hotelId": "H-003",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-06-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260820-1590",
+  "bookingId": "B-260817-13154",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-08-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261019-1591",
+  "bookingId": "B-261018-10871",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-10-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260625-1592",
+  "bookingId": "B-260622-10828",
+  "hotelId": "H-020",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-06-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260917-1593",
+  "bookingId": "B-260914-13409",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-09-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261103-1594",
+  "bookingId": "B-261101-12215",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-11-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260617-1595",
+  "bookingId": "B-260615-11395",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 217.",
+  "createdAt": {
+   "$date": "2026-06-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260930-1596",
+  "bookingId": "B-260927-10876",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-09-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261004-1597",
+  "bookingId": "B-260927-10471",
+  "hotelId": "H-009",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-10-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260512-1598",
+  "bookingId": "B-260504-10121",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 220.",
+  "createdAt": {
+   "$date": "2026-05-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260730-1599",
+  "bookingId": "B-260728-13466",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 217.",
+  "createdAt": {
+   "$date": "2026-07-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261110-1600",
+  "bookingId": "B-261109-12953",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-11-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260912-1601",
+  "bookingId": "B-260911-14516",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-09-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260601-1602",
+  "bookingId": "B-260529-12659",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-06-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260528-1603",
+  "bookingId": "B-260523-14263",
+  "hotelId": "H-006",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-05-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260612-1604",
+  "bookingId": "B-260609-13816",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-06-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260803-1605",
+  "bookingId": "B-260801-12721",
+  "hotelId": "H-016",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-08-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260713-1606",
+  "bookingId": "B-260708-12330",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-07-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260313-1607",
+  "bookingId": "B-260310-11427",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-03-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261120-1608",
+  "bookingId": "B-261119-14126",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-11-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260826-1609",
+  "bookingId": "B-260825-13815",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 220.",
+  "createdAt": {
+   "$date": "2026-08-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261120-1610",
+  "bookingId": "B-261116-12365",
+  "hotelId": "H-041",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 209.",
+  "createdAt": {
+   "$date": "2026-11-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261001-1611",
+  "bookingId": "B-260929-12661",
+  "hotelId": "H-022",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-10-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260327-1612",
+  "bookingId": "B-260325-14419",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 220.",
+  "createdAt": {
+   "$date": "2026-03-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260904-1613",
+  "bookingId": "B-260903-12582",
+  "hotelId": "H-008",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-09-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260730-1614",
+  "bookingId": "B-260728-14264",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-07-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260724-1615",
+  "bookingId": "B-260721-11413",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-07-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261216-1616",
+  "bookingId": "B-261214-14282",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-12-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261021-1617",
+  "bookingId": "B-261019-13980",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-10-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261021-1618",
+  "bookingId": "B-261019-13857",
+  "hotelId": "H-004",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-10-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261206-1619",
+  "bookingId": "B-261203-10092",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-12-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261012-1620",
+  "bookingId": "B-261011-10922",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-10-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260430-1621",
+  "bookingId": "B-260429-12289",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 212.",
+  "createdAt": {
+   "$date": "2026-04-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260422-1622",
+  "bookingId": "B-260419-14078",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-04-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260815-1623",
+  "bookingId": "B-260813-13334",
+  "hotelId": "H-041",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-08-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260522-1624",
+  "bookingId": "B-260518-12373",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 213.",
+  "createdAt": {
+   "$date": "2026-05-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261011-1625",
+  "bookingId": "B-261008-12498",
+  "hotelId": "H-010",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-10-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261225-1626",
+  "bookingId": "B-261220-13261",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-12-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261210-1627",
+  "bookingId": "B-261202-10339",
+  "hotelId": "H-005",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-12-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260330-1628",
+  "bookingId": "B-260328-10597",
+  "hotelId": "H-008",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-03-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260831-1629",
+  "bookingId": "B-260829-14135",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 211.",
+  "createdAt": {
+   "$date": "2026-08-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261220-1630",
+  "bookingId": "B-261217-11324",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-12-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260707-1631",
+  "bookingId": "B-260705-10559",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 206.",
+  "createdAt": {
+   "$date": "2026-07-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260430-1632",
+  "bookingId": "B-260427-11752",
+  "hotelId": "H-004",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-04-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260917-1633",
+  "bookingId": "B-260916-10880",
+  "hotelId": "H-017",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-09-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260803-1634",
+  "bookingId": "B-260802-14095",
+  "hotelId": "H-021",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-08-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261011-1635",
+  "bookingId": "B-261008-14508",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-10-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261103-1636",
+  "bookingId": "B-261028-11348",
+  "hotelId": "H-009",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-11-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261203-1637",
+  "bookingId": "B-261128-10261",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 212.",
+  "createdAt": {
+   "$date": "2026-12-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260712-1638",
+  "bookingId": "B-260709-12266",
+  "hotelId": "H-013",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-07-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260707-1639",
+  "bookingId": "B-260702-11016",
+  "hotelId": "H-006",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-07-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260715-1640",
+  "bookingId": "B-260714-11383",
+  "hotelId": "H-013",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-07-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260507-1641",
+  "bookingId": "B-260502-14238",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-05-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261208-1642",
+  "bookingId": "B-261205-10314",
+  "hotelId": "H-008",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-12-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261004-1643",
+  "bookingId": "B-261002-14557",
+  "hotelId": "H-013",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-10-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261228-1644",
+  "bookingId": "B-261226-11403",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-12-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261104-1645",
+  "bookingId": "B-261103-14274",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-11-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260907-1646",
+  "bookingId": "B-260904-10576",
+  "hotelId": "H-008",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-09-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261224-1647",
+  "bookingId": "B-261220-10399",
+  "hotelId": "H-012",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-12-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261217-1648",
+  "bookingId": "B-261215-12978",
+  "hotelId": "H-023",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-12-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260905-1649",
+  "bookingId": "B-260903-13813",
+  "hotelId": "H-003",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-09-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260614-1650",
+  "bookingId": "B-260612-14059",
+  "hotelId": "H-007",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-06-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261018-1651",
+  "bookingId": "B-261016-12194",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-10-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260328-1652",
+  "bookingId": "B-260326-11908",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-03-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260825-1653",
+  "bookingId": "B-260821-14457",
+  "hotelId": "H-001",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-08-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260502-1654",
+  "bookingId": "B-260501-14638",
+  "hotelId": "H-006",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-05-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261026-1655",
+  "bookingId": "B-261023-10945",
+  "hotelId": "H-006",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-10-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260401-1656",
+  "bookingId": "B-260329-14592",
+  "hotelId": "H-016",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-04-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260916-1657",
+  "bookingId": "B-260914-14311",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-09-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260826-1658",
+  "bookingId": "B-260823-13130",
+  "hotelId": "H-010",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-08-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260422-1659",
+  "bookingId": "B-260421-14046",
+  "hotelId": "H-004",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-04-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260711-1660",
+  "bookingId": "B-260710-12910",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-07-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260421-1661",
+  "bookingId": "B-260419-14439",
+  "hotelId": "H-022",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-04-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260305-1662",
+  "bookingId": "B-260304-13377",
+  "hotelId": "H-009",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-03-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261008-1663",
+  "bookingId": "B-261003-10083",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-10-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261105-1664",
+  "bookingId": "B-261104-10225",
+  "hotelId": "H-001",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-11-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260712-1665",
+  "bookingId": "B-260709-10552",
+  "hotelId": "H-008",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-07-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260519-1666",
+  "bookingId": "B-260516-14318",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 212.",
+  "createdAt": {
+   "$date": "2026-05-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261227-1667",
+  "bookingId": "B-261225-10421",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 213.",
+  "createdAt": {
+   "$date": "2026-12-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261106-1668",
+  "bookingId": "B-261031-13354",
+  "hotelId": "H-013",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-11-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260902-1669",
+  "bookingId": "B-260830-12900",
+  "hotelId": "H-009",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-09-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261219-1670",
+  "bookingId": "B-261216-10067",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-12-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261122-1671",
+  "bookingId": "B-261119-12993",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-11-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260704-1672",
+  "bookingId": "B-260701-12790",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 211.",
+  "createdAt": {
+   "$date": "2026-07-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260804-1673",
+  "bookingId": "B-260801-13416",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-08-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260710-1674",
+  "bookingId": "B-260709-12994",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-07-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260702-1675",
+  "bookingId": "B-260627-11272",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 210.",
+  "createdAt": {
+   "$date": "2026-07-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260412-1676",
+  "bookingId": "B-260407-12021",
+  "hotelId": "H-005",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-04-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260413-1677",
+  "bookingId": "B-260409-12030",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 212.",
+  "createdAt": {
+   "$date": "2026-04-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260820-1678",
+  "bookingId": "B-260818-11677",
+  "hotelId": "H-010",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 302.",
+  "createdAt": {
+   "$date": "2026-08-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260830-1679",
+  "bookingId": "B-260826-12085",
+  "hotelId": "H-009",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-08-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260314-1680",
+  "bookingId": "B-260312-10935",
+  "hotelId": "H-011",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-03-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260402-1681",
+  "bookingId": "B-260325-14664",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-04-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260622-1682",
+  "bookingId": "B-260618-14203",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-06-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261019-1683",
+  "bookingId": "B-261017-14090",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-10-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260725-1684",
+  "bookingId": "B-260721-13797",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 206.",
+  "createdAt": {
+   "$date": "2026-07-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260426-1685",
+  "bookingId": "B-260425-13250",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-04-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261205-1686",
+  "bookingId": "B-261204-14606",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-12-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260724-1687",
+  "bookingId": "B-260718-13957",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-07-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261017-1688",
+  "bookingId": "B-261015-14484",
+  "hotelId": "H-013",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-10-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261108-1689",
+  "bookingId": "B-261106-10663",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-11-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261130-1690",
+  "bookingId": "B-261128-12848",
+  "hotelId": "H-007",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-11-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261030-1691",
+  "bookingId": "B-261028-12025",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 210.",
+  "createdAt": {
+   "$date": "2026-10-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260525-1692",
+  "bookingId": "B-260520-12217",
+  "hotelId": "H-019",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-05-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260708-1693",
+  "bookingId": "B-260704-13447",
+  "hotelId": "H-012",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-07-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260401-1694",
+  "bookingId": "B-260330-12412",
+  "hotelId": "H-020",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-04-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260524-1695",
+  "bookingId": "B-260519-10327",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 206.",
+  "createdAt": {
+   "$date": "2026-05-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261205-1696",
+  "bookingId": "B-261202-10605",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 209.",
+  "createdAt": {
+   "$date": "2026-12-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260814-1697",
+  "bookingId": "B-260812-13413",
+  "hotelId": "H-016",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-08-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261007-1698",
+  "bookingId": "B-260930-14036",
+  "hotelId": "H-005",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-10-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260524-1699",
+  "bookingId": "B-260523-13819",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 208.",
+  "createdAt": {
+   "$date": "2026-05-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260919-1700",
+  "bookingId": "B-260915-10208",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-09-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260617-1701",
+  "bookingId": "B-260615-12381",
+  "hotelId": "H-010",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-06-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261114-1702",
+  "bookingId": "B-261111-12407",
+  "hotelId": "H-013",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-11-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260727-1703",
+  "bookingId": "B-260724-12347",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-07-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261116-1704",
+  "bookingId": "B-261113-10019",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-11-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260802-1705",
+  "bookingId": "B-260729-10585",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-08-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261214-1706",
+  "bookingId": "B-261211-11391",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 215.",
+  "createdAt": {
+   "$date": "2026-12-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261214-1707",
+  "bookingId": "B-261213-14129",
+  "hotelId": "H-022",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-12-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260414-1708",
+  "bookingId": "B-260412-13955",
+  "hotelId": "H-005",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-04-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260628-1709",
+  "bookingId": "B-260625-11819",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-06-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261119-1710",
+  "bookingId": "B-261118-12305",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-11-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261220-1711",
+  "bookingId": "B-261219-10579",
+  "hotelId": "H-009",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-12-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260926-1712",
+  "bookingId": "B-260925-13208",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 216.",
+  "createdAt": {
+   "$date": "2026-09-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260706-1713",
+  "bookingId": "B-260701-13660",
+  "hotelId": "H-009",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-07-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260314-1714",
+  "bookingId": "B-260311-13207",
+  "hotelId": "H-022",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-03-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260605-1715",
+  "bookingId": "B-260601-12640",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-06-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261106-1716",
+  "bookingId": "B-261103-12811",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-11-06T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260930-1717",
+  "bookingId": "B-260928-12571",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-09-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260305-1718",
+  "bookingId": "B-260303-11303",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 209.",
+  "createdAt": {
+   "$date": "2026-03-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261227-1719",
+  "bookingId": "B-261226-13540",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-12-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260910-1720",
+  "bookingId": "B-260909-11820",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 220.",
+  "createdAt": {
+   "$date": "2026-09-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260717-1721",
+  "bookingId": "B-260715-12861",
+  "hotelId": "H-019",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-07-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260326-1722",
+  "bookingId": "B-260322-13118",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-03-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260803-1723",
+  "bookingId": "B-260730-11505",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-08-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260709-1724",
+  "bookingId": "B-260705-11660",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 216.",
+  "createdAt": {
+   "$date": "2026-07-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260605-1725",
+  "bookingId": "B-260604-12037",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-06-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260711-1726",
+  "bookingId": "B-260709-11167",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-07-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260903-1727",
+  "bookingId": "B-260830-12814",
+  "hotelId": "H-012",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-09-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260417-1728",
+  "bookingId": "B-260415-12216",
+  "hotelId": "H-009",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-04-17T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260608-1729",
+  "bookingId": "B-260607-11249",
+  "hotelId": "H-014",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-06-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260916-1730",
+  "bookingId": "B-260915-11867",
+  "hotelId": "H-022",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-09-16T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260922-1731",
+  "bookingId": "B-260919-10827",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-09-22T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260404-1732",
+  "bookingId": "B-260402-11984",
+  "hotelId": "H-018",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-04-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261105-1733",
+  "bookingId": "B-261103-11831",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-11-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261023-1734",
+  "bookingId": "B-261019-10348",
+  "hotelId": "H-010",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-10-23T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260905-1735",
+  "bookingId": "B-260902-11154",
+  "hotelId": "H-005",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-09-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260714-1736",
+  "bookingId": "B-260712-11915",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-07-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261020-1737",
+  "bookingId": "B-261016-14127",
+  "hotelId": "H-023",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-10-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261113-1738",
+  "bookingId": "B-261111-13148",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 201.",
+  "createdAt": {
+   "$date": "2026-11-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260811-1739",
+  "bookingId": "B-260808-13396",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-08-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260309-1740",
+  "bookingId": "B-260303-10669",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-03-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260802-1741",
+  "bookingId": "B-260731-10530",
+  "hotelId": "H-011",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-08-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260324-1742",
+  "bookingId": "B-260321-14770",
+  "hotelId": "H-018",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-03-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260610-1743",
+  "bookingId": "B-260605-14130",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-06-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260428-1744",
+  "bookingId": "B-260427-13269",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-04-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260426-1745",
+  "bookingId": "B-260424-14545",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-04-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260515-1746",
+  "bookingId": "B-260513-13299",
+  "hotelId": "H-009",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-05-15T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261112-1747",
+  "bookingId": "B-261110-10574",
+  "hotelId": "H-010",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-11-12T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260726-1748",
+  "bookingId": "B-260724-14251",
+  "hotelId": "H-015",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-07-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260907-1749",
+  "bookingId": "B-260904-13193",
+  "hotelId": "H-012",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-09-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260524-1750",
+  "bookingId": "B-260522-12274",
+  "hotelId": "H-006",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 104.",
+  "createdAt": {
+   "$date": "2026-05-24T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260719-1751",
+  "bookingId": "B-260715-10431",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-07-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260826-1752",
+  "bookingId": "B-260824-11710",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-08-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260814-1753",
+  "bookingId": "B-260812-12404",
+  "hotelId": "H-003",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-08-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260409-1754",
+  "bookingId": "B-260404-10047",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-04-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260529-1755",
+  "bookingId": "B-260527-14271",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 206.",
+  "createdAt": {
+   "$date": "2026-05-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260918-1756",
+  "bookingId": "B-260916-10219",
+  "hotelId": "H-005",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-09-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260304-1757",
+  "bookingId": "B-260303-14571",
+  "hotelId": "H-008",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 405.",
+  "createdAt": {
+   "$date": "2026-03-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260419-1758",
+  "bookingId": "B-260415-11731",
+  "hotelId": "H-010",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 303.",
+  "createdAt": {
+   "$date": "2026-04-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260608-1759",
+  "bookingId": "B-260604-12634",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 211.",
+  "createdAt": {
+   "$date": "2026-06-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260325-1760",
+  "bookingId": "B-260323-14094",
+  "hotelId": "H-041",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 217.",
+  "createdAt": {
+   "$date": "2026-03-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260513-1761",
+  "bookingId": "B-260511-13662",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-05-13T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260908-1762",
+  "bookingId": "B-260903-12755",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-09-08T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260531-1763",
+  "bookingId": "B-260530-13641",
+  "hotelId": "H-016",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-05-31T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260514-1764",
+  "bookingId": "B-260511-12349",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-05-14T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261030-1765",
+  "bookingId": "B-261026-12128",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-10-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261130-1766",
+  "bookingId": "B-261126-11868",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 217.",
+  "createdAt": {
+   "$date": "2026-11-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261018-1767",
+  "bookingId": "B-261011-10910",
+  "hotelId": "H-012",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-10-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261125-1768",
+  "bookingId": "B-261120-13650",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-11-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260820-1769",
+  "bookingId": "B-260817-10114",
+  "hotelId": "H-014",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 403.",
+  "createdAt": {
+   "$date": "2026-08-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261103-1770",
+  "bookingId": "B-261027-12391",
+  "hotelId": "H-015",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-11-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260605-1771",
+  "bookingId": "B-260603-13474",
+  "hotelId": "H-041",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-06-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260609-1772",
+  "bookingId": "B-260606-10583",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-06-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260429-1773",
+  "bookingId": "B-260426-10516",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-04-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260318-1774",
+  "bookingId": "B-260314-10820",
+  "hotelId": "H-020",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-03-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261227-1775",
+  "bookingId": "B-261224-10804",
+  "hotelId": "H-041",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 218.",
+  "createdAt": {
+   "$date": "2026-12-27T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261001-1776",
+  "bookingId": "B-260929-14495",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-10-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260319-1777",
+  "bookingId": "B-260317-12545",
+  "hotelId": "H-001",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 301.",
+  "createdAt": {
+   "$date": "2026-03-19T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261020-1778",
+  "bookingId": "B-261019-12611",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 219.",
+  "createdAt": {
+   "$date": "2026-10-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261028-1779",
+  "bookingId": "B-261024-14101",
+  "hotelId": "H-003",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-10-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260911-1780",
+  "bookingId": "B-260907-11039",
+  "hotelId": "H-001",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-09-11T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260402-1781",
+  "bookingId": "B-260330-11671",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-04-02T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261105-1782",
+  "bookingId": "B-261102-10437",
+  "hotelId": "H-001",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-11-05T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260621-1783",
+  "bookingId": "B-260616-11758",
+  "hotelId": "H-001",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-06-21T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261009-1784",
+  "bookingId": "B-261004-11554",
+  "hotelId": "H-005",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 101.",
+  "createdAt": {
+   "$date": "2026-10-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260907-1785",
+  "bookingId": "B-260903-10141",
+  "hotelId": "H-011",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-09-07T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261225-1786",
+  "bookingId": "B-261222-13781",
+  "hotelId": "H-007",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 103.",
+  "createdAt": {
+   "$date": "2026-12-25T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260526-1787",
+  "bookingId": "B-260522-13114",
+  "hotelId": "H-015",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 402.",
+  "createdAt": {
+   "$date": "2026-05-26T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260518-1788",
+  "bookingId": "B-260516-10326",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 202.",
+  "createdAt": {
+   "$date": "2026-05-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260910-1789",
+  "bookingId": "B-260908-13079",
+  "hotelId": "H-001",
+  "score": 1,
+  "body": "The lift was noisy at night. We stayed in room 203.",
+  "createdAt": {
+   "$date": "2026-09-10T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260318-1790",
+  "bookingId": "B-260315-13459",
+  "hotelId": "H-002",
+  "score": 3,
+  "body": "A good location but the room was small. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-03-18T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260820-1791",
+  "bookingId": "B-260816-10987",
+  "hotelId": "H-021",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 404.",
+  "createdAt": {
+   "$date": "2026-08-20T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261228-1792",
+  "bookingId": "B-261225-13465",
+  "hotelId": "H-041",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 211.",
+  "createdAt": {
+   "$date": "2026-12-28T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260501-1793",
+  "bookingId": "B-260429-13560",
+  "hotelId": "H-002",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 204.",
+  "createdAt": {
+   "$date": "2026-05-01T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260804-1794",
+  "bookingId": "B-260801-13532",
+  "hotelId": "H-004",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 305.",
+  "createdAt": {
+   "$date": "2026-08-04T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-261230-1795",
+  "bookingId": "B-261227-14376",
+  "hotelId": "H-002",
+  "score": 2,
+  "body": "We waited a long time for clean towels. We stayed in room 105.",
+  "createdAt": {
+   "$date": "2026-12-30T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260803-1796",
+  "bookingId": "B-260730-10478",
+  "hotelId": "H-006",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 304.",
+  "createdAt": {
+   "$date": "2026-08-03T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260809-1797",
+  "bookingId": "B-260807-12693",
+  "hotelId": "H-014",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 102.",
+  "createdAt": {
+   "$date": "2026-08-09T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260429-1798",
+  "bookingId": "B-260427-14230",
+  "hotelId": "H-002",
+  "score": 5,
+  "body": "Excellent breakfast and a comfortable bed. We stayed in room 401.",
+  "createdAt": {
+   "$date": "2026-04-29T12:00:00Z"
+  }
+ },
+ {
+  "_id": "V-260916-1799",
+  "bookingId": "B-260912-12456",
+  "hotelId": "H-004",
+  "score": 4,
+  "body": "The staff were helpful and the room was quiet. We stayed in room 205.",
+  "createdAt": {
+   "$date": "2026-09-16T12:00:00Z"
+  }
+ }
+]
